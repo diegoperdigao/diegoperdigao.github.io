@@ -22,6 +22,9 @@ tags:
   - Smart Metering
 excerpt: "High-performance desktop application for bidirectional optical/serial diagnostics, billing parameterization, and integrity-verified firmware updates across massive Cronos NG+ energy meters."
 excerpt_pt: "Aplicação desktop de alta performance para comunicação óptica/serial, leitura diagnóstica, parametrização avançada e atualização resiliente de firmware da linha de medidores Cronos NG+."
+portfolio_image: "/images/portfolio/02-cronos-ng-plus.svg"
+portfolio_image_caption: "Cronos NG+ desktop engineering architecture with optical/serial bridges and integrity-verified firmware deployment."
+portfolio_image_caption_pt: "Arquitetura da ferramenta desktop Cronos NG+ com comunicação óptica/serial e atualização criptografada de firmware."
 ---
 
 <div class="lang-en" markdown="1">

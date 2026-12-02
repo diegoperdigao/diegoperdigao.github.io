@@ -23,6 +23,9 @@ tags:
   - D.Sc. Thesis
 excerpt: "Bilateral UFC–KTH doctoral investigation formulating decentralized LVQ prototype-based federated learning algorithms for real-world water leakage detection with low bandwidth and high privacy."
 excerpt_pt: "Pesquisa doutoral bilateral UFC–KTH formulando algoritmos federados baseados em protótipos LVQ para detecção descentralizada de vazamentos em redes reais de abastecimento de água."
+portfolio_image: "/images/portfolio/11-smart-water-phd.svg"
+portfolio_image_caption: "SMART WATER (UFC/KTH) decentralized LVQ federated learning architecture for privacy-preserving leakage localization."
+portfolio_image_caption_pt: "Arquitetura federada descentralizada baseada em protótipos LVQ do projeto SMART WATER (UFC/KTH) para detecção de vazamentos."
 ---
 
 <div class="lang-en" markdown="1">

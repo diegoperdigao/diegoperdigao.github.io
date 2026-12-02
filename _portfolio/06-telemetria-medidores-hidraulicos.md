@@ -21,6 +21,9 @@ tags:
   - Water Metering
 excerpt: "Outdoor testbed and telemetry platform assessing flow sensing accuracy, enclosure resilience, battery autonomy, and leak/backflow event transmission on digital water meters."
 excerpt_pt: "Infraestrutura experimental de campo e telemetria para validação de durabilidade de hidrômetros digitais, sensoriamento de vazão, autonomia energética e transmissão de eventos de perda/refluxo."
+portfolio_image: "/images/portfolio/06-smart-water-telemetry.svg"
+portfolio_image_caption: "Outdoor smart water telemetry testbed evaluating low-power flow sensing, enclosure resilience, and leak/backflow alerts."
+portfolio_image_caption_pt: "Bancada externa de telemetria hidráulica avaliando sensoriamento low-power, robustez ambiental e alarmes de perda/refluxo."
 ---
 
 <div class="lang-en" markdown="1">

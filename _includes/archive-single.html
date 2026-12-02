@@ -18,9 +18,14 @@
   {% endif %}
 {% endif %}
 
-<div class="{{ include.type | default: "list" }}__item{% if post.collection == 'portfolio' %} portfolio-item-wrap{% endif %}"{% if post.topics %} data-topics="{{ post.topics | join: ' ' }}"{% endif %}>
-  <article class="archive__item{% if post.collection == 'portfolio' %} portfolio-item-card{% endif %}" itemscope itemtype="http://schema.org/CreativeWork">
-    {% if include.type == "grid" and teaser %}
+<div class="{{ include.type | default: "list" }}__item{% if post.collection == 'portfolio' %} portfolio-item-wrap{% endif %}{% if post.collection == 'publications' %} pub-item-wrap{% endif %}"{% if post.topics %} data-topics="{{ post.topics | join: ' ' }}"{% endif %}>
+  <article class="archive__item{% if post.collection == 'portfolio' %} portfolio-item-card{% if post.portfolio_image %} archive__item--portfolio{% endif %}{% endif %}" itemscope itemtype="http://schema.org/CreativeWork">
+    {% if post.collection == 'portfolio' and post.portfolio_image %}
+      <a href="{{ base_path }}{{ post.url }}" class="portfolio-card__thumb" aria-label="{{ title | escape }}">
+        <img src="{{ post.portfolio_image | prepend: base_path }}" alt="{{ title | escape }}" loading="lazy">
+      </a>
+      <div class="portfolio-card__body">
+    {% elsif include.type == "grid" and teaser %}
       <div class="archive__item-teaser">
         <img src=
           {% if teaser contains "://" %}
@@ -122,6 +127,10 @@
           <pre id="{{ bib_id }}" class="pub-bibtex-code">{{ post.bibtex | strip }}</pre>
         </details>
       {% endif %}
+    {% endif %}
+
+    {% if post.collection == 'portfolio' and post.portfolio_image %}
+      </div>
     {% endif %}
 
   </article>

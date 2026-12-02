@@ -6,7 +6,7 @@ locale                   : "en-US"
 title                    : "Diego Perdigão Sousa"
 title_separator          : "-"
 name                     : &name "Diego Perdigão Sousa"
-description              : &description "Portfolio of Diego Perdigão Sousa, D.Sc. — Lead Researcher at Instituto Gridtech (Hexing Brasil), Ph.D. in Teleinformatics Engineering (UFC), and former Visiting Researcher at KTH (Sweden). Bridging AI/Federated Learning, Smart Grids, Smart Metering, and Regulated R&D (ANEEL & Lei de TICs/MCTI)."
+description              : &description "Portfolio of Diego Perdigão Sousa, Ph.D. — Tech Lead & Lead Researcher at Instituto Gridtech (Hexing Brasil), coordinating Data Science and regulated R&D (ANEEL, Lei de TICs & Lei do Bem). Expertise in Machine Learning, Time Series, Wavelets, Signal Processing, Anomaly Detection, Federated Learning, and Smart Grids."
 url                      : https://diegoperdigao.github.io
 baseurl                  : ""
 repository               : "diegoperdigao/diegoperdigao.github.io"
@@ -17,8 +17,8 @@ author:
   avatar           : "diego_photo.png"
   name             : "Diego Perdigão Sousa, D.Sc."
   pronouns         :
-  bio              : "Lead Researcher at Instituto Gridtech (Hexing Brasil) | D.Sc. in Teleinformatics Engineering (UFC) | Visiting Researcher (KTH, Sweden) | ANEEL & Lei de TICs R&D Governance"
-  bio_pt           : "Pesquisador Líder no Instituto Gridtech (Hexing Brasil) | Doutor em Engenharia de Teleinformática (UFC) | Pesquisador Visitante (KTH, Suécia) | Governança P&D ANEEL & Lei de TICs"
+  bio              : "Tech Lead & Lead Researcher at Instituto Gridtech (Hexing Brasil) | Data Science & R&D Coordination | Ph.D. (UFC) & KTH Exchange | ML, Time Series, Signal Processing & Smart Grids"
+  bio_pt           : "Tech Lead & Pesquisador Líder no Instituto Gridtech (Hexing Brasil) | Coordenação de P&D e Ciência de Dados | Doutor (UFC) & KTH | ML, Séries Temporais, Sinais & Smart Grids"
   location         : "Fortaleza, Ceará, Brazil"
   location_pt      : "Fortaleza, Ceará, Brasil"
   employer         :
@@ -166,6 +166,7 @@ exclude:
   - log
   - node_modules
   - package.json*
+  - pdf/Profile.pdf
   - Rakefile
   - README
   - README.md

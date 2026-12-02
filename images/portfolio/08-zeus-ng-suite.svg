@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Zeus NG Polyphase Smart Metering Engineering Suite">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#0f766e"/>
+    </marker>
+    <style>
+      .t{font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;fill:#0f172a}
+      .sub{font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;fill:#475569;font-size:13px}
+      .lbl{font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;fill:#0f766e;font-size:12px;font-weight:700;letter-spacing:.6px}
+    </style>
+  </defs>
+  <rect width="800" height="500" fill="#ffffff"/>
+  <rect x="24" y="20" width="752" height="54" rx="10" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="44" y="47" class="lbl">LEI DE TICs / MCTI · ZEUS NG POLYPHASE ENGINEERING SUITE</text>
+  <text x="44" y="65" class="sub">Load Curves, Seasonal Tariffs, Power Quality Harmonics (QEE) &amp; Mutual-Auth Firmware</text>
+
+  <rect x="34" y="106" width="440" height="264" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+  <text x="254" y="134" text-anchor="middle" class="lbl">ZEUS NG DESKTOP ENGINEERING SUITE</text>
+
+  <rect x="52" y="152" width="194" height="94" rx="8" fill="#ffffff" stroke="#0f766e"/>
+  <text x="149" y="178" text-anchor="middle" class="t" font-size="14" font-weight="700">Load Profile Curves</text>
+  <text x="149" y="197" text-anchor="middle" class="sub">Multi-Channel Mass Memory</text>
+  <polyline points="72,228 96,216 118,224 142,208 166,220 192,206 226,214" fill="none" stroke="#0f766e" stroke-width="2.2"/>
+
+  <rect x="262" y="152" width="194" height="94" rx="8" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="359" y="182" text-anchor="middle" class="t" font-size="14" font-weight="700">Seasonal Tariff Tables</text>
+  <text x="359" y="203" text-anchor="middle" class="sub">Peak / Off-Peak / Reactive</text>
+  <text x="359" y="222" text-anchor="middle" class="sub">Industrial Billing Config</text>
+
+  <rect x="52" y="260" width="194" height="92" rx="8" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="149" y="290" text-anchor="middle" class="t" font-size="14" font-weight="700">Power Quality (QEE)</text>
+  <text x="149" y="310" text-anchor="middle" class="sub">Harmonics, Sags &amp; Swells</text>
+  <text x="149" y="328" text-anchor="middle" class="sub">THD &amp; Disturbance Logs</text>
+
+  <rect x="262" y="260" width="194" height="92" rx="8" fill="#1e293b"/>
+  <text x="359" y="292" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#5eead4">Mutual Auth Security</text>
+  <text x="359" y="313" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="12" fill="#e2e8f0">Encrypted Transport &amp;</text>
+  <text x="359" y="330" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="12" fill="#e2e8f0">Signed Firmware Upgrade</text>
+
+  <line x1="474" y1="210" x2="538" y2="210" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="538" y1="268" x2="474" y2="268" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <rect x="544" y="106" width="222" height="264" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="655" y="134" text-anchor="middle" class="lbl">ZEUS NG METER</text>
+  <rect x="566" y="156" width="178" height="118" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <text x="655" y="188" text-anchor="middle" class="t" font-size="15" font-weight="700">Zeus NG</text>
+  <text x="655" y="208" text-anchor="middle" class="sub">Polyphase Smart Meter</text>
+  <rect x="588" y="222" width="134" height="32" rx="4" fill="#ccfbf1" stroke="#0f766e"/>
+  <text x="655" y="243" text-anchor="middle" font-family="Consolas,monospace" font-size="12" font-weight="700" fill="#0f766e">VA · VB · VC · QEE</text>
+  <rect x="566" y="288" width="178" height="64" rx="8" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="655" y="316" text-anchor="middle" class="t" font-size="13" font-weight="700">Industrial &amp; Commercial</text>
+  <text x="655" y="335" text-anchor="middle" class="sub">High-Accuracy Metering</text>
+
+  <rect x="34" y="400" width="732" height="76" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="54" y="428" class="lbl">ECOSYSTEM CAPABILITIES</text>
+  <text x="54" y="452" class="t" font-size="13" font-weight="600">Three-Phase Diagnostics &#183; Revenue Protection &#183; Cryptographically Verified Field Upgrades</text>
+</svg>

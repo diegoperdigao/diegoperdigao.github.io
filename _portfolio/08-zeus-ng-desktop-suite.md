@@ -22,6 +22,9 @@ tags:
   - Desktop Engineering Suite
 excerpt: "Desktop engineering suite for industrial/commercial Zeus NG polyphase meters supporting load-profile analysis, time-of-use tariffs, power quality harmonics, and authenticated firmware upgrades."
 excerpt_pt: "Suíte desktop de engenharia para o ecossistema polifásico Zeus NG, com leitura de curvas de carga, parametrização tarifária horo-sazonal, análise de qualidade de energia e firmware seguro."
+portfolio_image: "/images/portfolio/08-zeus-ng-suite.svg"
+portfolio_image_caption: "Zeus NG polyphase engineering suite spanning load curves, seasonal tariff tables, power quality (QEE), and signed firmware."
+portfolio_image_caption_pt: "Suíte desktop Zeus NG abrangendo curvas de carga, tarifação horo-sazonal, qualidade da energia (QEE) e firmware autenticado."
 ---
 
 <div class="lang-en" markdown="1">

@@ -23,6 +23,9 @@ tags:
   - Metrology Diagnostics
 excerpt: "Decoupled stateless inference and automated test orchestration engine exposing RESTful APIs for parallel metrological compliance diagnostics across calibration labs and factories."
 excerpt_pt: "Motor especialista stateless com endpoints RESTful para orquestração paralela de ensaios automatizados, diagnóstico metrológico e integração a sistemas fabris e laboratórios."
+portfolio_image: "/images/portfolio/04-stateless-rest-expert.svg"
+portfolio_image_caption: "Stateless RESTful diagnostic expert engine orchestrating parallel automated conformity tests for metering labs and MES."
+portfolio_image_caption_pt: "Motor especialista stateless RESTful orquestrando ensaios paralelos de conformidade metrológica para laboratórios e sistemas fabris."
 ---
 
 <div class="lang-en" markdown="1">

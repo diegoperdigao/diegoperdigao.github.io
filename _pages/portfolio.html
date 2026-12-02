@@ -54,9 +54,20 @@ Visão estruturada dos portfólios de P&amp;D regulado e incentivado coordenados
   </button>
 </div>
 
+<div class="quick-search-bar">
+  <i class="fa-solid fa-magnifying-glass quick-search-bar__icon" aria-hidden="true"></i>
+  <input type="search" class="quick-search-bar__input" data-portfolio-search data-placeholder-en="Search projects (e.g., ANEEL, LoRa, Wavelets, Federated, Zeus)..." data-placeholder-pt="Buscar projetos (ex.: ANEEL, LoRa, Wavelets, Federado, Zeus)..." placeholder="Search projects (e.g., ANEEL, LoRa, Wavelets, Federated, Zeus)..." aria-label="Search R&amp;D portfolio">
+  <button type="button" class="quick-search-bar__clear" data-clear-portfolio-search aria-label="Clear search" hidden>&times;</button>
+</div>
+
 <p class="portfolio-filter-status">
   <span class="lang-en" data-filter-count-en>Showing {{ site.portfolio.size }} of {{ site.portfolio.size }} projects</span>
   <span class="lang-pt" data-filter-count-pt>Exibindo {{ site.portfolio.size }} de {{ site.portfolio.size }} projetos</span>
+</p>
+
+<p class="empty-search-state is-hidden-by-filter" data-portfolio-empty>
+  <span class="lang-en">No R&amp;D projects matched your current filter and search terms.</span>
+  <span class="lang-pt">Nenhum projeto de P&amp;D correspondeu ao filtro e termo de busca selecionados.</span>
 </p>
 
 {% if site.portfolio_category %}

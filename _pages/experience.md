@@ -12,54 +12,60 @@ redirect_from:
 
 <div class="lang-en" markdown="1">
 
-### **Lead Researcher (Pesquisador Líder)**
+### **Tech Lead &amp; Lead Researcher | Data Science &amp; R&amp;D Coordination**
 **[Instituto Gridtech de Pesquisa e Desenvolvimento](https://hexing.com.br/)** (Grupo Hexing Brasil)  
-*April 2024 – Present* · Fortaleza, Ceará, Brazil
+*April 2024 – Present* · Eusébio, Ceará, Brazil
 
-As Lead Researcher at Instituto Gridtech — an accredited Science and Technology Institution (ICT) within the **Hexing Brasil** group — I lead the institutional technology roadmap, regulatory governance, and regulated R&amp;D project portfolios driving AI-enabled smart grid and metering solutions.
+Tech Lead and Lead Researcher heading the Data R&amp;D team at Instituto Gridtech (an accredited ICT within the **Hexing Brasil** group), balancing hands-on technical architecture with agile team coordination and execution of regulated R&amp;D portfolios.
 
-**Key Responsibilities &amp; Achievements:**
-* **Institutional Governance &amp; Accreditation:** Spearheaded the institutional accreditation of Instituto Gridtech with **CATI / MCTI**, alongside managing strategic renewals to maintain ICT qualification for regulated innovation funding.
-* **Regulated R&amp;D Portfolio Management:** End-to-end strategic and compliance oversight for complex R&amp;D portfolios under the **ANEEL R&amp;D Program** and **Lei de Informática / Lei de TICs**.
-* **Advanced Platform Development:** Technical architecture coordination and industrial validation across desktop firmware suites, offline-first mobile platforms, stateless diagnostic expert systems, automated production testbeds, distribution reclosers, and smart water telemetry.
-* **Strategic &amp; Legal Alignment:** Close collaboration with executive general management and legal counsel to structure, review, and endorse high-stakes R&amp;D agreements and university-industry partnerships.
-* **Technical Leadership:** Mentorship and coordination of multidisciplinary teams of researchers, software developers, and hardware/firmware engineers.
+**Key Responsibilities &amp; Deliverables:**
+* **AI &amp; Signal Processing Architecture:** Development and validation of Machine Learning and digital signal processing pipelines (time series, Wavelets, anomaly detection, and non-technical loss detection) for Smart Grids and AMI platforms in **Python** and **MATLAB**.
+* **Team Coordination &amp; Mentoring:** Technical leadership, hiring, and mentoring of multidisciplinary researchers and engineers, managing agile sprints, code/model reviews, technical deliverables, and model validation from **TRL 1 to production**.
+* **Regulated R&amp;D Project Management:** Technical coordination, milestone reporting, and regulatory compliance across multi-institutional projects funded by **ANEEL R&amp;D**, **Lei de TICs / Lei de Informática**, and **Lei do Bem**.
+* **International &amp; Academic Cooperation:** Technical alignment with national and international partners and technical support for **CATI/MCTI** institutional accreditation and renewals.
 
 ---
 
 ### **Postdoctoral Researcher (CNPq PDJ Fellow)**
 **[Federal University of Ceará (UFC)](https://www.ufc.br)** — SPIRAL Laboratory  
 *August 2024 – July 2025* · Fortaleza, Ceará, Brazil
-* Coordinated the project *Efficient Modeling of Predictive Systems Based on Competitive and Distributed Machine Learning* (completed July 31, 2025).
-* Applied Federated Learning to enhance anomaly detection in non-IID data, improving model explainability and reliability in distributed environments in partnership with **KTH Royal Institute of Technology** and **Uppsala University**.
+* Conducted postdoctoral research under Prof. Charles Casimiro Cavalcante (*Efficient Modeling of Predictive Systems Based on Competitive and Distributed Machine Learning*, completed July 31, 2025).
+* Applied Federated Learning to improve anomaly detection in non-IID data, focusing on explainability and reliability of distributed AI systems in partnership with **KTH Royal Institute of Technology** and **Uppsala University**.
 
 ---
 
 ### **Doctoral Researcher (Ph.D. Fellow)**
 **Federal University of Ceará (UFC)** — PPGETI / SPIRAL Laboratory  
 *February 2019 – January 2024* · Fortaleza, Ceará, Brazil
-* Researcher on *SMART WATER: Internet of Things for Water Distribution Networks*, developing decentralized prototype-based federated learning algorithms for real-world WDN leakage detection in partnership with **KTH Royal Institute of Technology**.
+* Doctoral research in Teleinformatics Engineering focusing on digital signal processing, machine learning, and distributed optimization, resulting in **new convergence analyses for Federated Learning** and a visiting doctoral exchange at KTH Royal Institute of Technology (Sweden) on *SMART WATER*.
 
 ---
 
-### **Visiting Researcher**
-**[KTH Royal Institute of Technology](https://www.kth.se/en)** — Networks and Systems Engineering (NSE) Division  
+### **Visiting Doctoral Researcher**
+**[KTH Royal Institute of Technology](https://www.kth.se/en)** — School of Electrical Engineering and Computer Science (Division of Network and Systems Engineering)  
 *January 2022 – December 2022* · Stockholm, Sweden
-* Doctoral research exchange under Prof. Carlo Fischione applying statistical signal processing and pattern recognition to distributed anomaly detection and edge data privacy.
+* Visiting researcher at EECS / NSE Division conducting Federated Learning research applied to leakage detection in water distribution networks with Prof. Carlo Fischione.
 
 ---
 
 ### **Master's Researcher (M.Sc. Fellow)**
 **Federal University of Ceará (UFC)** — Wireless Telecommunications Research Group (GTEL)  
-*February 2017 – January 2019* · Fortaleza, Ceará, Brazil
-* Investigated statistical signal processing and prototype-based pattern recognition (LVQ/GRLVQ) for short-circuit fault diagnosis in three-phase induction motors.
+*January 2017 – February 2019* · Fortaleza, Ceará, Brazil
+* Developed statistical signal processing and Machine Learning models for time series analysis and pattern recognition (LVQ/GRLVQ for induction motor condition monitoring), with peer-reviewed publications in **IEEE** and **SBIC** venues.
 
 ---
 
 ### **Undergraduate Researcher (CNPq Scientific Initiation Scholar)**
-**Federal University of Ceará (UFC)** — CENTAURO Laboratory  
-*January 2014 – January 2017* · Fortaleza, Ceará, Brazil
-* Contributed to *AMALIA: Advanced Machine Learning and Information Visualization Tools for Environmental Systems Analysis* alongside unsupervised SOM clustering for motor condition monitoring.
+**Nutec / CENTAURO Laboratory (UFC)** — Center of Reference in Automation and Robotics  
+*February 2014 – January 2017* · Fortaleza, Ceará, Brazil
+* Researcher at CENTAURO/Nutec conducting applied Machine Learning and robotics research with Prof. Guilherme Barreto (*AMALIA: Advanced Machine Learning and Information Visualization Tools* and unsupervised SOM fault analysis).
+
+---
+
+### **Undergraduate Researcher (Scientific Initiation)**
+**GTEL (UFC)** — Wireless Telecommunications Research Group  
+*July 2012 – February 2014* · Fortaleza, Ceará, Brazil
+* Scientific initiation researcher at GTEL/UFC working on experimental R&amp;D in wireless communications, digital signal processing, and Monte Carlo simulations in MATLAB.
 
 ---
 
@@ -80,54 +86,60 @@ As Lead Researcher at Instituto Gridtech — an accredited Science and Technolog
 
 <div class="lang-pt" markdown="1">
 
-### **Pesquisador Líder (Lead Researcher)**
+### **Pesquisador Líder | Coordenação Técnica em Ciência de Dados e P&amp;D**
 **[Instituto Gridtech de Pesquisa e Desenvolvimento](https://hexing.com.br/)** (Grupo Hexing Brasil)  
-*abril de 2024 – o momento* · Fortaleza, Ceará, Brasil
+*abril de 2024 – o momento* · Eusébio, Ceará, Brasil
 
-Como Pesquisador Líder no Instituto Gridtech — Instituição Científica e Tecnológica (ICT) credenciada pertencente ao grupo **Hexing Brasil** — conduzo o *roadmap* tecnológico institucional, a governança técnica e a gestão de portfólios de P&amp;D regulado voltados à transformação digital e transição energética no setor de *utilities*.
+Pesquisador Líder e Líder Técnico da equipe de **P&amp;D Dados** no Instituto Gridtech (ICT pertencente ao Grupo Hexing Brasil), equilibrando atuação prática em arquitetura técnica com coordenação ágil de equipe e execução de projetos de P&amp;D regulado.
 
 **Principais Responsabilidades e Entregas:**
-* **Governança Institucional e Credenciamento:** Liderança no credenciamento do Instituto Gridtech junto ao **CATI / MCTI** e na condução de renovações estratégicas para habilitação como ICT em aportes de inovação.
-* **Gestão de Portfólio de P&amp;D Regulado:** Coordenação ponta a ponta e conformidade de projetos complexos fomentados pelo **Programa de P&amp;D da ANEEL** e pela **Lei de Informática / Lei de TICs**.
-* **Arquitetura de Plataformas Avançadas:** Coordenação técnica e validação de plataformas desktop para medidores inteligentes, aplicativos móveis *offline-first*, sistemas especialistas *stateless* REST, bancadas modulares industriais, automação de religadores LoRa/Serial e telemetria hidráulica.
-* **Alinhamento Estratégico e Jurídico:** Interface contínua com diretoria executiva e departamento jurídico na estruturação, revisão e aprovação de contratos e parcerias tecnológicas de P&amp;D.
-* **Liderança Técnica Multidisciplinar:** Supervisão e mentoria de equipes de pesquisadores, desenvolvedores e engenheiros de hardware e software.
+* **Arquitetura de IA e Processamento de Sinais:** Desenvolvimento e validação de pipelines de Machine Learning e processamento digital de sinais (séries temporais, Wavelets, detecção de anomalias e identificação de perdas não técnicas — PNT) para Smart Grids e plataformas AMI em **Python** e **MATLAB**.
+* **Coordenação e Mentoria de Equipe:** Liderança técnica, contratação e mentoria de equipe multidisciplinar de pesquisadores e engenheiros, gerenciando sprints ágeis, entregas técnicas, revisões de código/modelos e evolução de **TRL 1 até a produção**.
+* **Gestão de Projetos de P&amp;D Regulado:** Coordenação técnica, relatórios de marcos e conformidade regulatória em projetos multi-institucionais fomentados por **P&amp;D ANEEL**, **Lei de TICs** e **Lei do Bem**.
+* **Cooperação Internacional e Acadêmica:** Alinhamento técnico com parceiros nacionais e internacionais e suporte técnico ao credenciamento e renovação institucional junto ao **CATI/MCTI**.
 
 ---
 
 ### **Pesquisador de Pós-Doutorado (Bolsista CNPq PDJ)**
 **[Universidade Federal do Ceará (UFC)](https://www.ufc.br)** — Laboratório SPIRAL  
 *agosto de 2024 – julho de 2025* · Fortaleza, Ceará, Brasil
-* Coordenação do projeto *Modelagem Eficiente de Sistemas Preditivos Baseados em Aprendizado de Máquina Competitivo e Distribuído* (concluído em 31 de julho de 2025).
-* Aplicação de Aprendizado Federado para detecção de anomalias em dados não-IID, com foco em explicabilidade e confiabilidade em parceria com o **KTH Royal Institute of Technology** e a **Universidade de Uppsala**.
+* Condução de pesquisa de pós-doutorado sob supervisão do Prof. Charles Casimiro Cavalcante (*Modelagem Eficiente de Sistemas Preditivos Baseados em Aprendizado de Máquina Competitivo e Distribuído*, concluído em 31 de julho de 2025).
+* Aplicação de Aprendizado Federado para aprimorar a detecção de anomalias em dados não-IID, com foco em explicabilidade e confiabilidade em parceria com o **KTH Royal Institute of Technology** e a **Universidade de Uppsala**.
 
 ---
 
 ### **Pesquisador de Doutorado**
 **Universidade Federal do Ceará (UFC)** — PPGETI / Laboratório SPIRAL  
 *fevereiro de 2019 – janeiro de 2024* · Fortaleza, Ceará, Brasil
-* Atuação no projeto *SMART WATER: Internet of Things for Water Distribution Networks*, desenvolvendo modelos federados baseados em protótipos para detecção de vazamentos em redes reais em parceria com o **KTH Royal Institute of Technology**.
+* Pesquisa de doutorado em Engenharia de Teleinformática com foco em processamento digital de sinais, aprendizado de máquina e otimização distribuída, resultando em **novas análises de convergência para Federated Learning** e estágio doutoral no KTH Royal Institute of Technology (Suécia) no projeto *SMART WATER*.
 
 ---
 
-### **Pesquisador Visitante (Doutorado Sanduíche)**
-**[KTH Royal Institute of Technology](https://www.kth.se/en)** — Networks and Systems Engineering (NSE) Division  
+### **Pesquisador Visitante de Doutorado**
+**[KTH Royal Institute of Technology](https://www.kth.se/en)** — School of Electrical Engineering and Computer Science (Division of Network and Systems Engineering)  
 *janeiro de 2022 – dezembro de 2022* · Estocolmo, Suécia
-* Intercâmbio doutoral sob supervisão do Prof. Carlo Fischione, aplicando processamento de sinais e reconhecimento de padrões em detecção de anomalias e privacidade de dados na borda.
+* Pesquisador visitante na EECS / Division of Network and Systems Engineering desenvolvendo pesquisa em Aprendizado Federado aplicado à detecção de vazamentos em redes de distribuição de água com o Prof. Carlo Fischione.
 
 ---
 
 ### **Pesquisador de Mestrado**
 **Universidade Federal do Ceará (UFC)** — Grupo de Pesquisa em Telecomunicações Sem Fio (GTEL)  
-*fevereiro de 2017 – janeiro de 2019* · Fortaleza, Ceará, Brasil
-* Pesquisa em processamento estatístico de sinais e classificadores baseados em protótipos (LVQ/GRLVQ) aplicados ao diagnóstico de curtos-circuitos em motores de indução trifásicos.
+*janeiro de 2017 – fevereiro de 2019* · Fortaleza, Ceará, Brasil
+* Desenvolvimento de modelos estatísticos de processamento de sinais e Machine Learning para análise de séries temporais e reconhecimento de padrões (LVQ/GRLVQ em motores de indução), com publicações revisadas por pares em veículos **IEEE** e **SBIC**.
 
 ---
 
 ### **Pesquisador de Iniciação Científica (Bolsista CNPq)**
-**Universidade Federal do Ceará (UFC)** — Laboratório CENTAURO  
-*janeiro de 2014 – janeiro de 2017* · Fortaleza, Ceará, Brasil
-* Atuação no projeto *AMALIA: Advanced Machine Learning and Information Visualization Tools for Environmental Systems Analysis* e em análises não supervisionadas (SOM) para monitoramento de falhas em máquinas elétricas.
+**Nutec / Laboratório CENTAURO (UFC)** — Centro de Referência em Automação e Robótica  
+*fevereiro de 2014 – janeiro de 2017* · Fortaleza, Ceará, Brasil
+* Pesquisador no CENTAURO/Nutec desenvolvendo pesquisa aplicada em Machine Learning e robótica com o Prof. Guilherme Barreto (projeto *AMALIA* e análise não supervisionada via mapas SOM).
+
+---
+
+### **Pesquisador de Iniciação Científica (Undergraduate Researcher)**
+**GTEL (UFC)** — Grupo de Pesquisa em Telecomunicações Sem Fio  
+*julho de 2012 – fevereiro de 2014* · Fortaleza, Ceará, Brasil
+* Atuação em pesquisa e desenvolvimento experimental em comunicações sem fio, processamento digital de sinais e simulações de Monte Carlo em MATLAB.
 
 ---
 
@@ -145,4 +157,3 @@ Como Pesquisador Líder no Instituto Gridtech — Instituição Científica e Te
 * **Revisão Científica (*Peer Review*):** *Water Supply* (IWA Publishing), *Congresso Brasileiro de Inteligência Computacional (CBIC)*, *Simpósio Brasileiro de Telecomunicações e Processamento de Sinais (SBrT)* e conferências/workshops IEEE.
 
 </div>
-

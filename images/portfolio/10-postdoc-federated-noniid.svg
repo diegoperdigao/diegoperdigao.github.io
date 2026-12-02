@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Postdoctoral Federated Learning on Non-IID Data Architecture">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#0f766e"/>
+    </marker>
+    <style>
+      .t{font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;fill:#0f172a}
+      .sub{font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;fill:#475569;font-size:13px}
+      .lbl{font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;fill:#0f766e;font-size:12px;font-weight:700;letter-spacing:.6px}
+    </style>
+  </defs>
+  <rect width="800" height="500" fill="#ffffff"/>
+  <rect x="24" y="20" width="752" height="54" rx="10" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="44" y="47" class="lbl">POSTDOC RESEARCH · CNPq PDJ · UFC / KTH / UPPSALA</text>
+  <text x="44" y="65" class="sub">Competitive &amp; Distributed Machine Learning for Explainable Anomaly Detection on Non-IID Data</text>
+
+  <rect x="34" y="106" width="212" height="264" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="140" y="134" text-anchor="middle" class="lbl">NON-IID EDGE NODES</text>
+  <rect x="52" y="152" width="176" height="58" rx="8" fill="#ffffff" stroke="#0f766e"/>
+  <text x="140" y="177" text-anchor="middle" class="t" font-size="13.5" font-weight="700">Client Node A</text>
+  <text x="140" y="195" text-anchor="middle" class="sub">Skewed Class Regime #1</text>
+  <rect x="52" y="222" width="176" height="58" rx="8" fill="#ffffff" stroke="#0f766e"/>
+  <text x="140" y="247" text-anchor="middle" class="t" font-size="13.5" font-weight="700">Client Node B</text>
+  <text x="140" y="265" text-anchor="middle" class="sub">Skewed Class Regime #2</text>
+  <rect x="52" y="292" width="176" height="58" rx="8" fill="#ffffff" stroke="#0f766e"/>
+  <text x="140" y="317" text-anchor="middle" class="t" font-size="13.5" font-weight="700">Client Node K</text>
+  <text x="140" y="335" text-anchor="middle" class="sub">Local Private Silo</text>
+
+  <line x1="246" y1="181" x2="306" y2="214" stroke="#0f766e" stroke-width="2.2" marker-end="url(#arr)"/>
+  <line x1="246" y1="251" x2="306" y2="238" stroke="#0f766e" stroke-width="2.2" marker-end="url(#arr)"/>
+  <line x1="246" y1="321" x2="306" y2="262" stroke="#0f766e" stroke-width="2.2" marker-end="url(#arr)"/>
+
+  <rect x="312" y="114" width="208" height="248" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+  <text x="416" y="144" text-anchor="middle" class="lbl">COMPETITIVE FL SERVER</text>
+  <rect x="330" y="164" width="172" height="78" rx="8" fill="#ffffff" stroke="#0f766e"/>
+  <text x="416" y="192" text-anchor="middle" class="t" font-size="13.5" font-weight="700">Prototype Aggregation</text>
+  <text x="416" y="212" text-anchor="middle" class="sub">Winner-Take-All &amp;</text>
+  <text x="416" y="229" text-anchor="middle" class="sub">Non-IID Drift Alignment</text>
+  <rect x="330" y="258" width="172" height="82" rx="8" fill="#0f766e"/>
+  <text x="416" y="290" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="13.5" font-weight="700" fill="#fff">Compact Communication</text>
+  <text x="416" y="310" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="12" fill="#ccfbf1">No Raw Telemetry</text>
+  <text x="416" y="326" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="12" fill="#ccfbf1">Exchanged</text>
+
+  <line x1="520" y1="238" x2="572" y2="238" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <rect x="578" y="114" width="188" height="248" rx="10" fill="#1e293b"/>
+  <text x="672" y="146" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#5eead4">GLOBAL CAPABILITIES</text>
+  <rect x="596" y="166" width="152" height="76" rx="8" fill="#0f172a" stroke="#2dd4bf"/>
+  <text x="672" y="196" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="13.5" font-weight="700" fill="#fff">Explainable AI</text>
+  <text x="672" y="216" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="12" fill="#cbd5e1">Human-Readable</text>
+  <text x="672" y="232" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="12" fill="#cbd5e1">Prototype Rules</text>
+  <rect x="596" y="258" width="152" height="82" rx="8" fill="#0f172a" stroke="#2dd4bf"/>
+  <text x="672" y="289" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="13.5" font-weight="700" fill="#fff">Robust Reliability</text>
+  <text x="672" y="309" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="12" fill="#cbd5e1">Low-Footprint</text>
+  <text x="672" y="325" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="12" fill="#cbd5e1">Distributed Inference</text>
+
+  <rect x="34" y="400" width="732" height="76" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="54" y="428" class="lbl">INTERNATIONAL ACADEMIC COOPERATION</text>
+  <text x="54" y="452" class="t" font-size="13" font-weight="600">SPIRAL Lab (UFC) &#183; KTH Royal Institute of Technology &#183; Uppsala University</text>
+</svg>

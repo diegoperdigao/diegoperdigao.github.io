@@ -23,6 +23,9 @@ tags:
   - M.Sc. Dissertation
 excerpt: "Master's research at GTEL (UFC) applying prototype-based classifiers (LVQ, GLVQ, GRLVQ) over electrical and acoustic signatures to detect stator winding short-circuit faults."
 excerpt_pt: "Pesquisa de mestrado no GTEL (UFC) aplicando classificadores baseados em protótipos (LVQ, GLVQ, GRLVQ) sobre sinais elétricos e acústicos para detecção de curtos-circuitos em motores."
+portfolio_image: "/images/portfolio/12-motor-fault-lvq.svg"
+portfolio_image_caption: "Non-invasive induction motor condition monitoring pipeline applying GLVQ/GRLVQ relevance learning to stator short circuits."
+portfolio_image_caption_pt: "Pipeline não invasivo de monitoramento de motores de indução aplicando GLVQ/GRLVQ ao diagnóstico de curtos-circuitos."
 ---
 
 <div class="lang-en" markdown="1">

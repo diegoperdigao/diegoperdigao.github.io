@@ -22,6 +22,9 @@ tags:
   - CNPq PDJ
 excerpt: "Postdoctoral project applying Federated Learning and competitive prototype architectures to anomaly detection under non-IID distributions, prioritizing explainability and distributed reliability."
 excerpt_pt: "Projeto de Pós-Doutorado (CNPq PDJ) aplicando Aprendizado Federado e modelos competitivos à detecção de anomalias em dados não-IID com foco em explicabilidade e confiabilidade."
+portfolio_image: "/images/portfolio/10-postdoc-federated-noniid.svg"
+portfolio_image_caption: "Competitive federated prototype learning framework designed for explainable anomaly detection across non-IID edge nodes."
+portfolio_image_caption_pt: "Arquitetura de aprendizado federado competitivo baseada em protótipos para detecção explicável de anomalias em dados não-IID."
 ---
 
 <div class="lang-en" markdown="1">

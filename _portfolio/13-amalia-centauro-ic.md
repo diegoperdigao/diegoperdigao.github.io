@@ -22,6 +22,9 @@ tags:
   - CNPq Scholar
 excerpt: "CNPq scientific initiation at CENTAURO Lab (UFC) investigating unsupervised pattern recognition, Self-Organizing Maps (SOM) clustering, and data visualization for environmental and industrial systems."
 excerpt_pt: "Iniciação Científica (CNPq) no Laboratório CENTAURO (UFC) focada em reconhecimento de padrões não supervisionado, agrupamento via Mapas Auto-Organizáveis (SOM) e visualização de dados."
+portfolio_image: "/images/portfolio/13-amalia-som.svg"
+portfolio_image_caption: "Self-Organizing Map (SOM) clustering and codebook prototype selection workflow for exploratory fault and environmental analysis."
+portfolio_image_caption_pt: "Fluxo com Mapas Auto-Organizáveis (SOM) para agrupamento, seleção de protótipos e visualização exploratória de padrões."
 ---
 
 <div class="lang-en" markdown="1">

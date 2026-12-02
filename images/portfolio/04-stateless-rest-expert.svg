@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Stateless Expert Diagnostic System Architecture">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#0f766e"/>
+    </marker>
+    <style>
+      .t{font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;fill:#0f172a}
+      .sub{font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;fill:#475569;font-size:13px}
+      .lbl{font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;fill:#0f766e;font-size:12px;font-weight:700;letter-spacing:.6px}
+    </style>
+  </defs>
+  <rect width="800" height="500" fill="#ffffff"/>
+  <rect x="24" y="20" width="752" height="54" rx="10" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="44" y="47" class="lbl">LEI DE TICs / MCTI · STATELESS EXPERT DIAGNOSTIC &amp; TEST SYSTEM</text>
+  <text x="44" y="65" class="sub">Parallel Automated Metrology Verification with RESTful Enterprise Interoperability</text>
+
+  <rect x="34" y="108" width="180" height="264" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="124" y="136" text-anchor="middle" class="lbl">CLIENTS / LABS</text>
+  <rect x="50" y="156" width="148" height="56" rx="8" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="124" y="181" text-anchor="middle" class="t" font-size="13.5" font-weight="700">Calibration Labs</text>
+  <text x="124" y="199" text-anchor="middle" class="sub">Test Benches</text>
+  <rect x="50" y="226" width="148" height="56" rx="8" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="124" y="251" text-anchor="middle" class="t" font-size="13.5" font-weight="700">Factory MES</text>
+  <text x="124" y="269" text-anchor="middle" class="sub">Production Orchestration</text>
+  <rect x="50" y="296" width="148" height="56" rx="8" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="124" y="321" text-anchor="middle" class="t" font-size="13.5" font-weight="700">Smart Meters</text>
+  <text x="124" y="339" text-anchor="middle" class="sub">Telemetry Payloads</text>
+
+  <line x1="214" y1="240" x2="256" y2="240" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <rect x="262" y="158" width="102" height="164" rx="10" fill="#0f766e"/>
+  <text x="313" y="226" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#fff">RESTful</text>
+  <text x="313" y="246" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#fff">API</text>
+  <text x="313" y="268" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="11.5" fill="#ccfbf1">JSON / HTTPS</text>
+
+  <line x1="364" y1="186" x2="412" y2="156" stroke="#0f766e" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="364" y1="240" x2="412" y2="240" stroke="#0f766e" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="364" y1="294" x2="412" y2="324" stroke="#0f766e" stroke-width="2" marker-end="url(#arr)"/>
+
+  <rect x="418" y="108" width="184" height="264" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+  <text x="510" y="134" text-anchor="middle" class="lbl">STATELESS ENGINE</text>
+  <rect x="436" y="148" width="148" height="58" rx="8" fill="#ffffff" stroke="#0f766e"/>
+  <text x="510" y="173" text-anchor="middle" class="t" font-size="13" font-weight="700">Worker #1 Inference</text>
+  <text x="510" y="191" text-anchor="middle" class="sub">Normative Rules</text>
+  <rect x="436" y="218" width="148" height="58" rx="8" fill="#ffffff" stroke="#0f766e"/>
+  <text x="510" y="243" text-anchor="middle" class="t" font-size="13" font-weight="700">Worker #2 Inference</text>
+  <text x="510" y="261" text-anchor="middle" class="sub">Parallel Execution</text>
+  <rect x="436" y="288" width="148" height="58" rx="8" fill="#ffffff" stroke="#0f766e"/>
+  <text x="510" y="313" text-anchor="middle" class="t" font-size="13" font-weight="700">Worker #N Inference</text>
+  <text x="510" y="331" text-anchor="middle" class="sub">Horizontal Scale</text>
+
+  <line x1="602" y1="240" x2="640" y2="240" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <rect x="646" y="134" width="120" height="212" rx="10" fill="#1e293b"/>
+  <text x="706" y="194" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#5eead4">DIAGNOSIS</text>
+  <text x="706" y="224" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#fff">Pass / Fail</text>
+  <text x="706" y="246" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="12" fill="#cbd5e1">Conformity</text>
+  <text x="706" y="264" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="12" fill="#cbd5e1">Score &amp;</text>
+  <text x="706" y="282" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="12" fill="#cbd5e1">Trace Report</text>
+
+  <rect x="34" y="400" width="732" height="76" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="54" y="428" class="lbl">ARCHITECTURE HIGHLIGHTS</text>
+  <text x="54" y="452" class="t" font-size="13" font-weight="600">Zero Session State &#183; Deterministic Expert Rules &#183; High-Concurrency Automated Test Orchestration</text>
+</svg>

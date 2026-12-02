@@ -1,18 +1,64 @@
 /* ==========================================================================
-   PRINT STYLES
-   ========================================================================== */
-
-/*
-   Hide the following elements on print
+   PRINT STYLES (Optimized for clean A4 CV printing)
    ========================================================================== */
 
 @media print {
   .masthead,
+  .masthead__controls,
+  .sidebar,
   .toc,
+  .pub-toc,
+  .cv-download-box,
+  .portfolio-filter-bar,
+  .portfolio-filter-status,
+  .quick-search-bar,
+  .pub-actions,
+  .pub-bibtex-details,
+  .back-link,
+  .back-to-top,
   .page__share,
   .page__related,
-  .ads,
-  .page__footer {
-    display: none;
+  .page__footer,
+  .img-lightbox {
+    display: none !important;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #111827 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    font-size: 11pt;
+    line-height: 1.45;
+  }
+
+  #main,
+  .archive,
+  .page {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    float: none !important;
+  }
+
+  a {
+    color: #0f766e !important;
+    text-decoration: none !important;
+  }
+
+  h1, h2, h3 {
+    color: #0f172a !important;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .snapshot-card,
+  .portfolio-item-card,
+  .portfolio-meta-sheet {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    background: #ffffff !important;
   }
 }

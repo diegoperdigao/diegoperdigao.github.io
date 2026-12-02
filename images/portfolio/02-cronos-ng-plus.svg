@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Cronos NG+ Desktop Suite Architecture">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#0f766e"/>
+    </marker>
+    <style>
+      .t{font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;fill:#0f172a}
+      .sub{font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;fill:#475569;font-size:13px}
+      .lbl{font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;fill:#0f766e;font-size:12px;font-weight:700;letter-spacing:.6px}
+    </style>
+  </defs>
+  <rect width="800" height="500" fill="#ffffff"/>
+  <rect x="24" y="20" width="752" height="54" rx="10" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="44" y="47" class="lbl">LEI DE TICs / MCTI · CRONOS NG+ SMART METERING SUITE</text>
+  <text x="44" y="65" class="sub">Command, Billing Parameterization, Diagnostics &amp; Integrity-Verified Firmware Update</text>
+
+  <rect x="34" y="102" width="250" height="276" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="159" y="130" text-anchor="middle" class="lbl">DESKTOP APPLICATION</text>
+  <rect x="52" y="148" width="214" height="62" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="159" y="175" text-anchor="middle" class="t" font-size="14" font-weight="700">Command &amp; Diagnostics</text>
+  <text x="159" y="195" text-anchor="middle" class="sub">Electrical &amp; Billing Registers</text>
+  <rect x="52" y="224" width="214" height="62" rx="8" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="159" y="251" text-anchor="middle" class="t" font-size="14" font-weight="700">Mass Parameterization</text>
+  <text x="159" y="271" text-anchor="middle" class="sub">Batch Operational Config</text>
+  <rect x="52" y="300" width="214" height="60" rx="8" fill="#1e293b"/>
+  <text x="159" y="326" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#fff">Crypto Firmware Loader</text>
+  <text x="159" y="346" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="12" fill="#cbd5e1">SHA / Signature Integrity</text>
+
+  <line x1="284" y1="205" x2="342" y2="205" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="342" y1="275" x2="284" y2="275" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <rect x="348" y="136" width="166" height="208" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+  <text x="431" y="166" text-anchor="middle" class="lbl">PHYSICAL LINKS</text>
+  <rect x="366" y="184" width="130" height="60" rx="8" fill="#ffffff" stroke="#0f766e"/>
+  <text x="431" y="210" text-anchor="middle" class="t" font-size="14" font-weight="700">Optical Probe</text>
+  <text x="431" y="229" text-anchor="middle" class="sub">ABNT / IEC Port</text>
+  <rect x="366" y="260" width="130" height="60" rx="8" fill="#ffffff" stroke="#0f766e"/>
+  <text x="431" y="286" text-anchor="middle" class="t" font-size="14" font-weight="700">Serial Bridge</text>
+  <text x="431" y="305" text-anchor="middle" class="sub">RS-232 / RS-485</text>
+
+  <line x1="514" y1="205" x2="572" y2="205" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="572" y1="275" x2="514" y2="275" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <rect x="578" y="102" width="188" height="276" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="672" y="130" text-anchor="middle" class="lbl">FIELD DEVICES</text>
+  <rect x="602" y="152" width="140" height="104" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <rect x="622" y="172" width="100" height="32" rx="4" fill="#ccfbf1" stroke="#0f766e"/>
+  <text x="672" y="193" text-anchor="middle" font-family="Consolas,monospace" font-size="13" font-weight="700" fill="#0f766e">00428.6 kWh</text>
+  <text x="672" y="228" text-anchor="middle" class="t" font-size="14" font-weight="700">Cronos NG+</text>
+  <text x="672" y="245" text-anchor="middle" class="sub">Mass Energy Meter</text>
+
+  <rect x="602" y="274" width="140" height="84" rx="8" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="672" y="304" text-anchor="middle" class="t" font-size="13" font-weight="700">Safe Flash Boot</text>
+  <text x="672" y="324" text-anchor="middle" class="sub">Rollback-Protected</text>
+  <text x="672" y="342" text-anchor="middle" class="sub">Firmware Update</text>
+
+  <rect x="34" y="400" width="732" height="76" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="54" y="428" class="lbl">HIGH-PERFORMANCE FIELD &amp; LAB WORKFLOW</text>
+  <text x="54" y="452" class="t" font-size="13" font-weight="600">Low-Latency Framing &#183; Resilient Retry Recovery &#183; Cryptographic Verification</text>
+</svg>

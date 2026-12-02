@@ -48,6 +48,21 @@ jobs:
         run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
         env:
           JEKYLL_ENV: production
+      - name: Verify built site
+        run: |
+          test -s _site/assets/js/site-controls.js
+          test ! -e _site/pdf/Profile.pdf
+          test -s _site/pdf/Resume_Diego_Perdigao_Sousa.pdf
+          for i in 01-repotex-aneel 02-cronos-ng-plus 03-mobile-offline-first 04-stateless-rest-expert 05-industrial-validation 06-smart-water-telemetry 07-recloser-hxd820-lora 08-zeus-ng-suite 09-ai-ticket-observability 10-postdoc-federated-noniid 11-smart-water-phd 12-motor-fault-lvq 13-amalia-som; do
+            test -s "_site/images/portfolio/${i}.svg"
+          done
+          ruby -e '
+            html = File.read("_site/index.html")
+            html.scan(/<script(?![^>]*\bsrc=)[^>]*>(.*?)<\/script>/m).each_with_index do |m, idx|
+              body = m[0].gsub(/https?:\/\/\S+/, "")
+              abort("Single-line // comment found in compressed inline script ##{idx}") if body.match?(/(^|\s)\/\//)
+            end
+          '
       - name: Upload artifact
         # Automatically uploads an artifact from the './_site' directory by default
         uses: actions/upload-pages-artifact@v3

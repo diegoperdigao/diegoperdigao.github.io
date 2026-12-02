@@ -26,6 +26,11 @@ layout: default
     <div class="page__inner-wrap">
       {% unless page.header.overlay_color or page.header.overlay_image %}
         <header>
+          {% if page.collection == 'portfolio' %}
+            <p class="back-link-wrap"><a href="{{ base_path }}/portfolio/" class="back-link">&larr; <span class="lang-en">Back to R&amp;D Portfolio</span><span class="lang-pt">Voltar ao Portfólio de P&amp;D</span></a></p>
+          {% elsif page.collection == 'publications' %}
+            <p class="back-link-wrap"><a href="{{ base_path }}/publications/" class="back-link">&larr; <span class="lang-en">Back to Publications</span><span class="lang-pt">Voltar às Publicações</span></a></p>
+          {% endif %}
           {% if page.title %}
             <h1 class="page__title" itemprop="headline">
               {% if page.title_pt %}
@@ -82,6 +87,24 @@ layout: default
       {% endunless %}
 
       <section class="page__content" itemprop="text">
+        {% if page.collection == 'portfolio' and page.portfolio_image %}
+          <figure class="portfolio-figure">
+            <img src="{{ page.portfolio_image | prepend: base_path }}"
+                 alt="{{ page.title | escape }}"
+                 data-zoomable="true"
+                 data-caption-en="{{ page.portfolio_image_caption | default: page.title | escape }}"
+                 data-caption-pt="{{ page.portfolio_image_caption_pt | default: page.title_pt | default: page.title | escape }}">
+            <figcaption>
+              {% if page.portfolio_image_caption %}
+                <span class="lang-en">{{ page.portfolio_image_caption }}</span>
+                <span class="lang-pt">{{ page.portfolio_image_caption_pt | default: page.portfolio_image_caption }}</span>
+              {% endif %}
+              <span class="portfolio-figure__hint">
+                (<span class="lang-en">Click to enlarge</span><span class="lang-pt">Clique para ampliar</span>)
+              </span>
+            </figcaption>
+          </figure>
+        {% endif %}
         {{ content }}
 
         {% if page.citation %}

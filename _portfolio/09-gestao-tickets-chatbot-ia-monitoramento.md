@@ -21,6 +21,9 @@ tags:
   - Smart Support Ops
 excerpt: "AI-enabled support and observability platform pairing an NLP conversational triage agent with real-time service health monitoring and proactive network anomaly alerting."
 excerpt_pt: "Infraestrutura inteligente que integra agente conversacional baseado em NLP para triagem e classificação semântica de tickets com módulo de observabilidade e alertas em tempo real."
+portfolio_image: "/images/portfolio/09-ai-ticket-observability.svg"
+portfolio_image_caption: "Integrated NLP chatbot triage and active observability probes correlating support tickets with live service telemetry."
+portfolio_image_caption_pt: "Triagem por chatbot NLP integrada a probes de observabilidade ativa correlacionando chamados e telemetria de serviços."
 ---
 
 <div class="lang-en" markdown="1">

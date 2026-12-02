@@ -22,6 +22,9 @@ tags:
   - Utility Field Ops
 excerpt: "Offline-first mobile field operations platform enabling utility audits and technical inspections via dynamic forms, transactional local persistence, and multi-layer session security."
 excerpt_pt: "Solução móvel offline-first para serviços técnicos e auditorias de campo em concessionárias, com formulários dinâmicos, persistência local transacional e isolamento de sessão multicamadas."
+portfolio_image: "/images/portfolio/03-mobile-offline-first.svg"
+portfolio_image_caption: "Offline-first field service architecture combining dynamic forms, transactional SQLite storage, and multi-layer session isolation."
+portfolio_image_caption_pt: "Arquitetura mobile offline-first unindo formulários dinâmicos, persistência transacional local e isolamento de sessão multicamadas."
 ---
 
 <div class="lang-en" markdown="1">

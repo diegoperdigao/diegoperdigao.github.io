@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="SMART WATER PhD Research Federated Leakage Detection Architecture">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#0f766e"/>
+    </marker>
+    <style>
+      .t{font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;fill:#0f172a}
+      .sub{font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;fill:#475569;font-size:13px}
+      .lbl{font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;fill:#0f766e;font-size:12px;font-weight:700;letter-spacing:.6px}
+    </style>
+  </defs>
+  <rect width="800" height="500" fill="#ffffff"/>
+  <rect x="24" y="20" width="752" height="54" rx="10" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="44" y="47" class="lbl">PH.D. RESEARCH · SMART WATER (UFC &amp; KTH ROYAL INSTITUTE OF TECHNOLOGY)</text>
+  <text x="44" y="65" class="sub">Privacy-Preserving Federated Prototype-Based Models for Municipal Water Leakage Detection</text>
+
+  <rect x="34" y="106" width="236" height="264" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="152" y="134" text-anchor="middle" class="lbl">MUNICIPAL WATER NETWORK</text>
+  <line x1="62" y1="196" x2="242" y2="196" stroke="#64748b" stroke-width="6" stroke-linecap="round"/>
+  <line x1="152" y1="196" x2="152" y2="288" stroke="#64748b" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="92" cy="196" r="16" fill="#0f766e"/>
+  <text x="92" y="200" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" fill="#fff">S1</text>
+  <circle cx="212" cy="196" r="16" fill="#0f766e"/>
+  <text x="212" y="200" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" fill="#fff">S2</text>
+  <circle cx="152" cy="272" r="16" fill="#dc2626"/>
+  <text x="152" y="276" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" fill="#fff">LEAK</text>
+  <text x="152" y="324" text-anchor="middle" class="t" font-size="13" font-weight="700">Edge Telemetry Loggers</text>
+  <text x="152" y="343" text-anchor="middle" class="sub">Acoustic &amp; Flow Signatures</text>
+
+  <line x1="270" y1="238" x2="314" y2="238" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <rect x="320" y="106" width="224" height="264" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+  <text x="432" y="134" text-anchor="middle" class="lbl">FEDERATED LVQ MODEL</text>
+  <rect x="338" y="152" width="188" height="72" rx="8" fill="#ffffff" stroke="#0f766e"/>
+  <text x="432" y="179" text-anchor="middle" class="t" font-size="13.5" font-weight="700">Local Prototype Training</text>
+  <text x="432" y="198" text-anchor="middle" class="sub">Raw Signals Stay On-Node</text>
+  <text x="432" y="214" text-anchor="middle" class="sub">Data Privacy Preserved</text>
+  <rect x="338" y="240" width="188" height="110" rx="8" fill="#ffffff" stroke="#0f766e"/>
+  <text x="432" y="266" text-anchor="middle" class="t" font-size="13.5" font-weight="700">Federated Aggregation</text>
+  <circle cx="386" cy="306" r="7" fill="#0f766e"/>
+  <circle cx="404" cy="296" r="7" fill="#0f766e"/>
+  <circle cx="468" cy="316" r="7" fill="#dc2626"/>
+  <circle cx="456" cy="296" r="7" fill="#dc2626"/>
+  <line x1="428" y1="280" x2="428" y2="338" stroke="#94a3b8" stroke-dasharray="4 3" stroke-width="1.5"/>
+  <text x="432" y="343" text-anchor="middle" class="sub">Low Bandwidth Exchange</text>
+
+  <line x1="544" y1="238" x2="584" y2="238" stroke="#0f766e" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <rect x="590" y="106" width="176" height="264" rx="10" fill="#1e293b"/>
+  <text x="678" y="138" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#5eead4">OUTCOMES</text>
+  <rect x="606" y="156" width="144" height="62" rx="8" fill="#0f172a" stroke="#2dd4bf"/>
+  <text x="678" y="184" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#fff">Leakage Detection</text>
+  <text x="678" y="203" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="11.5" fill="#cbd5e1">Real Municipal Data</text>
+  <rect x="606" y="232" width="144" height="58" rx="8" fill="#0f172a" stroke="#2dd4bf"/>
+  <text x="678" y="259" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#fff">D.Sc. Thesis 2024</text>
+  <text x="678" y="277" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="11.5" fill="#cbd5e1">UFC / KTH Co-Advised</text>
+  <rect x="606" y="302" width="144" height="50" rx="8" fill="#0f766e"/>
+  <text x="678" y="331" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#fff">Wiley &amp; Water Supply</text>
+
+  <rect x="34" y="400" width="732" height="76" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="54" y="428" class="lbl">SCIENTIFIC IMPACT</text>
+  <text x="54" y="452" class="t" font-size="13" font-weight="600">Convergence Analysis &#183; Clustering-Guided Training &#183; Edge Telemetry Efficiency</text>
+</svg>

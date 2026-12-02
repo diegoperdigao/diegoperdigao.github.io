@@ -21,6 +21,9 @@ tags:
   - Energy Transition
 excerpt: "ANEEL-regulated R&D initiative designing and validating advanced methodologies for operational reliability, intelligent power asset monitoring, and grid resilience."
 excerpt_pt: "Projeto regulado pela ANEEL focado em concepção, modelagem e validação experimental de metodologias avançadas para confiabilidade operacional e monitoramento inteligente no setor elétrico."
+portfolio_image: "/images/portfolio/01-repotex-aneel.svg"
+portfolio_image_caption: "REPOTEX ANEEL R&D pipeline integrating grid telemetry, Wavelet/time-series AI analytics, and resilience monitoring."
+portfolio_image_caption_pt: "Arquitetura REPOTEX (P&D ANEEL) integrando telemetria da rede, análise com Wavelets/séries temporais e resiliência operacional."
 ---
 
 <div class="lang-en" markdown="1">

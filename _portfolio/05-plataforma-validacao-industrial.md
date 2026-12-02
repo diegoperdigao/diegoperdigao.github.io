@@ -22,6 +22,9 @@ tags:
   - Metrological Traceability
 excerpt: "Modular end-of-line validation and real-time calibration platform integrating closed-loop test protocols and per-unit metrological traceability on high-throughput production lines."
 excerpt_pt: "Plataforma inteligente e modular para validação funcional e aferição em esteiras industriais de alto volume, com malha fechada, calibração em tempo real e rastreabilidade individual."
+portfolio_image: "/images/portfolio/05-industrial-validation.svg"
+portfolio_image_caption: "Modular end-of-line validation bench delivering closed-loop electrical calibration and per-unit metrological traceability."
+portfolio_image_caption_pt: "Bancada modular industrial com chaveamento em malha fechada, calibração em tempo real e rastreabilidade individual."
 ---
 
 <div class="lang-en" markdown="1">

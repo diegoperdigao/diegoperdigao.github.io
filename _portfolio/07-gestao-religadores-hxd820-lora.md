@@ -22,6 +22,9 @@ tags:
   - Telecontrol
 excerpt: "Specialized control and monitoring software integrating long-range LoRa radio and serial links for remote protection maneuvers and oscillographic capture on HXD820 reclosers."
 excerpt_pt: "Software de monitoramento, parametrização e telecontrole para religadores automáticos HXD820 integrando comunicação LoRa e serial para manobras remotas e registro oscilográfico."
+portfolio_image: "/images/portfolio/07-recloser-hxd820-lora.svg"
+portfolio_image_caption: "HXD820 single-phase recloser automation platform integrating LoRa radio, industrial serial, telecontrol, and fault oscillography."
+portfolio_image_caption_pt: "Plataforma para religadores HXD820 integrando comunicação LoRa, porta serial, telecontrole e oscilografia de eventos."
 ---
 
 <div class="lang-en" markdown="1">

@@ -10,184 +10,154 @@ redirect_from:
 
 <div class="lang-en" markdown="1">
 
-**Diego Perdigão Sousa, Ph.D. (D.Sc.)** is a **Tech Lead &amp; Lead Researcher** with a Doctorate in Teleinformatics Engineering and **10+ years of experience** bridging applied scientific research with industrial Data Science and Signal Processing solutions. Heading the **Data R&amp;D team** at **Instituto Gridtech de Pesquisa e Desenvolvimento** (an accredited ICT within the **Hexing Brasil** group), he combines hands-on technical architecture with agile team coordination — leading PhDs, M.Sc. researchers, and engineers across sprints, code/model reviews, and technology roadmaps from **TRL 1 to production** for Smart Grids and Advanced Metering Infrastructure (AMI).
+**Diego Perdigão Sousa, Ph.D. (D.Sc.)** is a **Data Scientist and R&amp;D Leader** with a Doctorate in Teleinformatics Engineering (UFC, visiting research at KTH Sweden, and CNPq Postdoctoral Fellowship at SPIRAL Lab) and **10+ years of experience** turning advanced scientific research into scalable Artificial Intelligence, Machine Learning, and Digital Signal Processing products.
 
-He holds a **B.Sc. in Computer Engineering**, an **M.Sc.**, and a **Ph.D. (D.Sc.) in Teleinformatics Engineering** from the **Federal University of Ceará (UFC)**, complemented by a doctoral research exchange at **KTH Royal Institute of Technology** (Stockholm, Sweden) and a **CNPq Postdoctoral Fellowship** at UFC's **SPIRAL Laboratory** in partnership with KTH and Uppsala University. He is open to conversations on technical leadership, Staff/Principal Data Science roles, R&amp;D coordination/management, and applied AI challenges.
+Currently serving as **Lead Researcher** at **Instituto Gridtech de Pesquisa e Desenvolvimento** (**Hexing Group**), a **CATI/MCTI-accredited** Science and Technology Institute (ICT), he bridges hands-on AI architecture and modeling with **Data &amp; R&amp;D people management** and **regulated portfolio governance** for Smart Grids and Advanced Metering Infrastructure (AMI).
+
+<div class="impact-strip" aria-label="Career impact metrics">
+  <div class="impact-stat">
+    <span class="impact-stat__value">10+</span>
+    <span class="impact-stat__label">Years in AI, ML &amp; DSP</span>
+  </div>
+  <div class="impact-stat">
+    <span class="impact-stat__value">13</span>
+    <span class="impact-stat__label">R&amp;D &amp; Academic Projects</span>
+  </div>
+  <div class="impact-stat">
+    <span class="impact-stat__value">12</span>
+    <span class="impact-stat__label">Scientific Publications</span>
+  </div>
+  <div class="impact-stat">
+    <span class="impact-stat__value">UFC · KTH · Uppsala</span>
+    <span class="impact-stat__label">International &amp; ICT R&amp;D</span>
+  </div>
+</div>
 
 <div class="snapshot-grid">
   <div class="snapshot-card">
-    <div class="snapshot-card__eyebrow">Technical Leadership &amp; R&amp;D</div>
-    <div class="snapshot-card__title">Tech Lead &amp; Lead Researcher @ Instituto Gridtech</div>
-    <p class="snapshot-card__meta">Data R&amp;D team leadership, TRL 1–to–production roadmaps, agile sprints, and ANEEL, Lei de TICs &amp; Lei do Bem portfolios.</p>
+    <div class="snapshot-card__eyebrow">Data &amp; R&amp;D Team Management</div>
+    <div class="snapshot-card__title">People Leadership &amp; TRL 1–to–Production</div>
+    <p class="snapshot-card__meta">Building, hiring, mentoring, and leading PhDs, M.Sc. researchers, and engineers across agile sprints and code/model reviews.</p>
   </div>
   <div class="snapshot-card">
-    <div class="snapshot-card__eyebrow">Academic Background</div>
-    <div class="snapshot-card__title">Ph.D. (UFC) &amp; KTH Sweden Exchange</div>
-    <p class="snapshot-card__meta">Postdoctoral Researcher (CNPq PDJ, UFC/KTH/Uppsala) &middot; Ph.D. GPA 8.96/10 &middot; M.Sc. GPA 8.89/10 &middot; SPIRAL, GTEL &amp; CENTAURO.</p>
+    <div class="snapshot-card__eyebrow">Regulated R&amp;D Governance</div>
+    <div class="snapshot-card__title">ANEEL, Lei de TICs, Lei do Bem &amp; CATI/MCTI</div>
+    <p class="snapshot-card__meta">End-to-end technical coordination, scheduling, milestone reporting, and regulatory compliance within an accredited ICT.</p>
   </div>
   <div class="snapshot-card">
-    <div class="snapshot-card__eyebrow">AI, Time Series &amp; DSP</div>
-    <div class="snapshot-card__title">Python ML Stack, Wavelets &amp; NTL</div>
-    <p class="snapshot-card__meta">Anomaly &amp; non-technical loss (NTL/PNT) detection, Wavelets, and non-IID Federated Learning in Python (PyTorch, Scikit-learn, SciPy) &amp; MATLAB.</p>
+    <div class="snapshot-card__eyebrow">Machine Learning &amp; Signal Processing</div>
+    <div class="snapshot-card__title">Time Series, Wavelets, NTL &amp; Federated AI</div>
+    <p class="snapshot-card__meta">Anomaly &amp; non-technical loss (NTL) detection, multi-resolution DSP, and non-IID Federated Learning in Python &amp; MATLAB.</p>
   </div>
   <div class="snapshot-card">
-    <div class="snapshot-card__eyebrow">Governance, Standards &amp; Output</div>
-    <div class="snapshot-card__title">CATI/MCTI, ISO, WIPO &amp; Wiley-IEEE</div>
-    <p class="snapshot-card__meta">ISO 9001/14001/45001 Auditor (IEMAX) &middot; WIPO IP DL101P BR &middot; Publications with Wiley-IEEE Press, Springer &amp; IWA.</p>
+    <div class="snapshot-card__eyebrow">Scientific &amp; International Track</div>
+    <div class="snapshot-card__title">Ph.D. &amp; Postdoc (UFC) · KTH Exchange</div>
+    <p class="snapshot-card__meta">Published with Wiley-IEEE Press, Springer &amp; IWA; WIPO Intellectual Property and ISO 9001/14001/45001 Auditor.</p>
   </div>
 </div>
 
 ---
 
-### Core Engineering &amp; Scientific Pillars
+### Featured Work
 
-* **Machine Learning &amp; Signal Processing:** Conception, prototyping, and validation of anomaly detection algorithms, **time series modeling**, **multi-resolution analysis (Wavelets)**, **non-technical loss (NTL) detection**, and **Federated Learning** for non-IID data using **Python** (`NumPy`, `Pandas`, `SciPy`, `Scikit-learn`, `PyTorch`) and **MATLAB**.
-* **R&amp;D Team Coordination &amp; Mentoring:** Technical leadership, recruiting, and mentoring of multidisciplinary teams (PhDs, M.Sc. researchers, and engineers), running agile sprints, model/code reviews, and end-to-end delivery from **TRL 1 to production**.
-* **Regulated R&amp;D Governance &amp; Technical Cooperation:** Coordination of innovation portfolios funded under **ANEEL R&amp;D**, **Lei de Informática (Lei de TICs)**, and **Lei do Bem**, including **CATI/MCTI** ICT accreditation support and international university partnerships.
-* **Interpretable Prototype-Based ML &amp; Smart Infrastructure:** Geometric distance-based models (SOM, GLVQ, GRLVQ, and ensembles) prioritizing explainability and lightweight edge inference for utilities, smart metering, and critical infrastructure.
+<div class="featured-grid">
+  <a href="/portfolio/01-projeto-repotex-aneel/" class="featured-card">
+    <span class="featured-card__eyebrow">Regulated R&amp;D · ANEEL</span>
+    <strong class="featured-card__title">Projeto REPOTEX</strong>
+    <p class="featured-card__desc">AI, time series, and signal processing architecture for intelligent metering &amp; smart grid operations at Instituto Gridtech.</p>
+    <span class="featured-card__cta">View technical sheet &rarr;</span>
+  </a>
+  <a href="/publication/2025-federated-prototype-iot-chapter" class="featured-card">
+    <span class="featured-card__eyebrow">Publication · Wiley-IEEE Press (2025)</span>
+    <strong class="featured-card__title">Federated Prototype Learning for IoT</strong>
+    <p class="featured-card__desc">Book chapter formulating interpretable, communication-efficient federated models validated on real utility telemetry.</p>
+    <span class="featured-card__cta">Read abstract &amp; BibTeX &rarr;</span>
+  </a>
+  <a href="/portfolio/11-smart-water-phd-ufc-kth/" class="featured-card">
+    <span class="featured-card__eyebrow">International R&amp;D · UFC &amp; KTH Sweden</span>
+    <strong class="featured-card__title">SMART WATER</strong>
+    <p class="featured-card__desc">Privacy-preserving non-IID federated leakage detection across distributed hydraulic/acoustic telemetry loggers.</p>
+    <span class="featured-card__cta">Explore research project &rarr;</span>
+  </a>
+</div>
 
----
-
-### Academic Education
-
-* **Postdoctoral Fellowship in Teleinformatics Engineering** · *Federal University of Ceará (UFC)* · 2024 – 2025
-  * Project: *Efficient Modeling of Predictive Systems Based on Competitive and Distributed Machine Learning* (CNPq PDJ, SPIRAL Lab, partnership with KTH and Uppsala University).
-* **Ph.D. (D.Sc.) in Teleinformatics Engineering** · *Federal University of Ceará (UFC)* · 2019 – 2024 · *GPA: 8.96/10*
-  * Thesis: [*Leakage Detection in a Real Water Distribution Network Through a Federated Prototype-Based Model*](https://repositorio.ufc.br/handle/riufc/80329).
-  * Advisors: Prof. Dr. Charles Casimiro Cavalcante (UFC) and Prof. Dr. Carlo Fischione (KTH Royal Institute of Technology).
-* **Visiting Doctoral Researcher** · *KTH Royal Institute of Technology (School of EECS / NSE Division)*, Stockholm, Sweden · Jan – Dec 2022.
-* **M.Sc. in Teleinformatics Engineering** · *Federal University of Ceará (UFC)* · 2017 – 2019 · *GPA: 8.89/10*
-  * Dissertation: [*Short-Circuit Fault Detection in Three-Phase Induction Motors Using Prototype-Based Classifiers*](http://repositorio.ufc.br/handle/riufc/49906).
-* **B.Sc. in Computer Engineering** · *Federal University of Ceará (UFC)* · 2011 – 2017 · *GPA: 7.43/10*
-  * Undergraduate Thesis: *Unsupervised Analysis of Faults in Three-Phase Induction Motors* (Advisor: Prof. Dr. Guilherme de Alencar Barreto).
-
----
-
-### Leadership &amp; Industry R&amp;D
-
-* **Instituto Gridtech de Pesquisa e Desenvolvimento (Grupo Hexing Brasil)**
-  * **Role:** Tech Lead &amp; Lead Researcher · Apr 2024 – Present · Eusébio, Ceará, Brazil
-  * Heads the Data R&amp;D team, combining hands-on AI/signal processing architecture with agile coordination, CATI/MCTI institutional accreditation support, and compliance across **ANEEL R&amp;D**, **Lei de TICs**, and **Lei do Bem** portfolios.
-
-*(Detailed technical sheets for all 13 ANEEL, Lei de TICs/MCTI, and Academic R&amp;D projects are presented under [R&amp;D Portfolio](/portfolio/), and full career milestones appear under [Experience](/experience/).)*
-
----
-
-### Selected Publications
-
-* **A Federated Prototype-Based Model for IoT Systems: A Study Case for Leakage Detection in a Real Water Distribution Network**  
-  DP Sousa, JMB da Silva Jr, CC Cavalcante, C Fischione  
-  In *Wireless Sensor Networks in Smart Environments*, Ch. 12, pp. 273–298, **Wiley-IEEE Press**, 2025.  
-  [DOI: 10.1002/9781394249879.ch12](https://doi.org/10.1002/9781394249879.ch12)
-* **Leakage detection in water distribution networks using machine-learning strategies**  
-  D Sousa, R Du, JMB da Silva Jr, CC Cavalcante, C Fischione  
-  *Water Supply*, vol. 23, no. 3, pp. 1115–1126, 2023.  
-  [DOI: 10.2166/ws.2023.054](https://doi.org/10.2166/ws.2023.054)
-* **Interpretable Water Leakage Detection Using Federated Prototype-Based Learning**  
-  DP Sousa, P Souza Neto, JMB da Silva Jr, CC Cavalcante, C Fischione  
-  *XVII Congresso Brasileiro de Inteligência Computacional (CBIC)*, Belo Horizonte, Brazil, 2025.  
-  [Proceedings Link](https://sbia.org.br/eventos/cbic_2025/cbic2025-1189943/)
-* **QoS Predictability in V2X Communication with Machine Learning**  
-  D Cavalcante, I Guerreiro, W Sun, CC Cavalcante, DA Sousa  
-  *IEEE 91st Vehicular Technology Conference (VTC2020-Spring)*, Antwerp, Belgium, 2020.  
-  [DOI: 10.1109/VTC2020-Spring48590.2020.9129490](https://doi.org/10.1109/VTC2020-Spring48590.2020.9129490)
-* **LVQ-type Classifiers for Condition Monitoring of Induction Motors: A Performance Comparison**  
-  DP Sousa, GA Barreto, CC Cavalcante, CMS Medeiros  
-  *Advances in Self-Organizing Maps, Learning Vector Quantization, Clustering and Data Visualization (WSOM+ 2019)*, Springer, vol. 976, pp. 130–139, 2019.  
-  [DOI: 10.1007/978-3-030-19642-4_13](https://doi.org/10.1007/978-3-030-19642-4_13)
-
-Explore the complete catalog under [Publications](/publications/), [Google Scholar](https://scholar.google.com/citations?user=T7MdEY0AAAAJ&hl=pt-BR), [ResearchGate](https://www.researchgate.net/profile/Diego-Sousa-18), or [Lattes Curriculum](http://lattes.cnpq.br/3866699869645553).
+Explore the full **[R&amp;D Portfolio](/portfolio/)** (13 projects &amp; architecture diagrams), **[Publications](/publications/)** (12 works with BibTeX), **[Experience &amp; Education](/experience/)**, or **[CV](/cv/)**.
 
 </div>
 
 <div class="lang-pt" markdown="1">
 
-**Diego Perdigão Sousa, D.Sc.** é **Pesquisador Líder e Líder Técnico (Tech Lead)** com Doutorado em Engenharia de Teleinformática e **mais de 10 anos de experiência** conectando pesquisa científica aplicada a soluções de Ciência de Dados e Processamento de Sinais em ambiente industrial. Atualmente à frente da equipe de **P&amp;D Dados** no **Instituto Gridtech de Pesquisa e Desenvolvimento** (ICT pertencente ao grupo **Hexing Brasil**), combina atuação prática em arquitetura técnica com coordenação ágil de equipes de doutores, mestres e engenheiros, conduzindo *roadmaps* de **TRL 1 até a entrega em produção** para redes elétricas inteligentes (Smart Grids) e infraestrutura de medição avançada (AMI).
+**Diego Perdigão Sousa, D.Sc.** é **Cientista de Dados e Líder de P&amp;D** com Doutorado em Engenharia de Teleinformática (UFC, estágio doutoral no KTH Suécia e Pós-Doutorado CNPq no Lab. SPIRAL) e **mais de 10 anos de experiência** transformando pesquisa científica avançada em soluções escaláveis de Inteligência Artificial, Machine Learning e Processamento Digital de Sinais.
 
-Possui **Bacharelado em Engenharia de Computação**, **Mestrado** e **Doutorado em Engenharia de Teleinformática** pela **Universidade Federal do Ceará (UFC)**, além de estágio doutoral no **KTH Royal Institute of Technology** (Estocolmo, Suécia) e experiência de **Pós-Doutorado (CNPq)** no **Laboratório SPIRAL (UFC)** em parceria com o KTH e a Universidade de Uppsala. Aberto a conversas sobre liderança técnica, posições Staff/Principal em Ciência de Dados, coordenação/gerência de P&amp;D e desafios em IA aplicada.
+Atualmente atua como **Pesquisador Líder** no **Instituto Gridtech de Pesquisa e Desenvolvimento** (**Grupo Hexing**), ICT **credenciada junto ao CATI/MCTI**, unindo atuação prática em arquitetura e modelagem de IA à **gestão da equipe de P&amp;D Dados** e à **governança de portfólios regulados** para Smart Grids e Infraestrutura de Medição Avançada (AMI).
+
+<div class="impact-strip" aria-label="Métricas de trajetória">
+  <div class="impact-stat">
+    <span class="impact-stat__value">10+</span>
+    <span class="impact-stat__label">Anos em IA, ML &amp; Sinais</span>
+  </div>
+  <div class="impact-stat">
+    <span class="impact-stat__value">13</span>
+    <span class="impact-stat__label">Projetos de P&amp;D &amp; Pesquisa</span>
+  </div>
+  <div class="impact-stat">
+    <span class="impact-stat__value">12</span>
+    <span class="impact-stat__label">Publicações Científicas</span>
+  </div>
+  <div class="impact-stat">
+    <span class="impact-stat__value">UFC · KTH · Uppsala</span>
+    <span class="impact-stat__label">P&amp;D Internacional &amp; ICT</span>
+  </div>
+</div>
 
 <div class="snapshot-grid">
   <div class="snapshot-card">
-    <div class="snapshot-card__eyebrow">Liderança Técnica &amp; P&amp;D</div>
-    <div class="snapshot-card__title">Tech Lead &amp; Pesquisador Líder @ Gridtech</div>
-    <p class="snapshot-card__meta">Liderança da equipe de P&amp;D Dados, roadmaps de TRL 1 à produção, sprints ágeis e portfólios P&amp;D ANEEL, Lei de TICs e Lei do Bem.</p>
+    <div class="snapshot-card__eyebrow">Gestão de Equipes de P&amp;D Dados</div>
+    <div class="snapshot-card__title">Liderança &amp; Entregas de TRL 1 à Produção</div>
+    <p class="snapshot-card__meta">Gestão direta, contratação, mentoria e liderança técnica de doutores, mestres e engenheiros em sprints ágeis e revisões de código/modelos.</p>
   </div>
   <div class="snapshot-card">
-    <div class="snapshot-card__eyebrow">Base Acadêmica</div>
-    <div class="snapshot-card__title">Doutor (UFC) &amp; Intercâmbio no KTH (Suécia)</div>
-    <p class="snapshot-card__meta">Pós-Doutorado (CNPq PDJ, UFC/KTH/Uppsala) &middot; CRA Doutorado 8,96/10 &middot; CRA Mestrado 8,89/10 &middot; SPIRAL, GTEL e CENTAURO.</p>
+    <div class="snapshot-card__eyebrow">Governança de P&amp;D Regulado</div>
+    <div class="snapshot-card__title">ANEEL, Lei de TICs, Lei do Bem &amp; CATI/MCTI</div>
+    <p class="snapshot-card__meta">Coordenação técnica ponta a ponta, cronogramas, prestação de contas e conformidade regulatória em ICT credenciada junto ao MCTI.</p>
   </div>
   <div class="snapshot-card">
-    <div class="snapshot-card__eyebrow">IA, Séries Temporais &amp; Sinais</div>
-    <div class="snapshot-card__title">Stack Python ML, Wavelets &amp; PNT</div>
-    <p class="snapshot-card__meta">Detecção de anomalias e perdas não técnicas (PNT), Wavelets e Aprendizado Federado não-IID em Python (PyTorch, Scikit-learn, SciPy) e MATLAB.</p>
+    <div class="snapshot-card__eyebrow">Machine Learning &amp; Sinais</div>
+    <div class="snapshot-card__title">Séries Temporais, Wavelets, PNT &amp; FL</div>
+    <p class="snapshot-card__meta">Detecção de anomalias e perdas não técnicas (PNT), análise multirresolução e Aprendizado Federado não-IID em Python e MATLAB.</p>
   </div>
   <div class="snapshot-card">
-    <div class="snapshot-card__eyebrow">Governança, Normas &amp; Produção</div>
-    <div class="snapshot-card__title">CATI/MCTI, ISO, WIPO &amp; Wiley-IEEE</div>
-    <p class="snapshot-card__meta">Auditor Interno ISO 9001/14001/45001 (IEMAX) &middot; Propriedade Intelectual DL101P BR (WIPO) &middot; Publicações Wiley-IEEE, Springer e IWA.</p>
+    <div class="snapshot-card__eyebrow">Base Científica Internacional</div>
+    <div class="snapshot-card__title">Doutor &amp; Pós-Doc (UFC) · KTH Suécia</div>
+    <p class="snapshot-card__meta">Publicações pela Wiley-IEEE Press, Springer e IWA; Propriedade Intelectual (WIPO) e Auditor Interno NBR/ISO 9001, 14001 e 45001.</p>
   </div>
 </div>
 
 ---
 
-### Principais Frentes Técnicas e de Liderança
+### Projetos e Obras em Destaque
 
-* **Machine Learning e Processamento de Sinais:** Concepção, prototipação e validação prática de algoritmos de detecção de anomalias, **modelagem de séries temporais**, **análise multirresolução (Wavelets)**, **detecção de perdas não técnicas (PNT)** e **Federated Learning** para dados não-IID, utilizando **Python** (`NumPy`, `Pandas`, `SciPy`, `Scikit-learn`, `PyTorch`) e **MATLAB**.
-* **Coordenação e Gestão de Equipes de P&amp;D:** Liderança técnica, recrutamento e mentoria de equipes multidisciplinares (pesquisadores doutores, mestres e engenheiros), conduzindo *sprints* ágeis, revisões técnicas de código e modelos, e evolução de **TRL 1 até a entrega em produção**.
-* **Gestão de P&amp;D Regulado e Cooperação Técnica:** Coordenação técnica de portfólios fomentados por **P&amp;D ANEEL**, **Lei de Informática (Lei de TICs)** e **Lei do Bem**, além de suporte técnico ao credenciamento institucional no **CATI/MCTI** e cooperação internacional.
-* **IA Interpretável Baseada em Protótipos:** Arquiteturas geométricas baseadas em distância (SOM, GLVQ, GRLVQ e comitês) com transparência nas decisões e baixo custo computacional embarcado.
+<div class="featured-grid">
+  <a href="/portfolio/01-projeto-repotex-aneel/" class="featured-card">
+    <span class="featured-card__eyebrow">P&amp;D Regulado · ANEEL</span>
+    <strong class="featured-card__title">Projeto REPOTEX</strong>
+    <p class="featured-card__desc">Arquitetura de IA, séries temporais e processamento de sinais para medição inteligente e Smart Grids no Instituto Gridtech.</p>
+    <span class="featured-card__cta">Ver ficha técnica &rarr;</span>
+  </a>
+  <a href="/publication/2025-federated-prototype-iot-chapter" class="featured-card">
+    <span class="featured-card__eyebrow">Publicação · Wiley-IEEE Press (2025)</span>
+    <strong class="featured-card__title">Aprendizado Federado em Sistemas IoT</strong>
+    <p class="featured-card__desc">Capítulo de livro propondo modelos federados interpretáveis baseados em protótipos validados em telemetria real de utilidades.</p>
+    <span class="featured-card__cta">Ver resumo e BibTeX &rarr;</span>
+  </a>
+  <a href="/portfolio/11-smart-water-phd-ufc-kth/" class="featured-card">
+    <span class="featured-card__eyebrow">P&amp;D Internacional · UFC &amp; KTH Suécia</span>
+    <strong class="featured-card__title">SMART WATER</strong>
+    <p class="featured-card__desc">Detecção distribuída de vazamentos com aprendizado federado não-IID preservando privacidade em sensores hidráulicos e acústicos.</p>
+    <span class="featured-card__cta">Explorar projeto &rarr;</span>
+  </a>
+</div>
 
----
-
-### Formação Acadêmica
-
-* **Pós-Doutorado em Engenharia de Teleinformática** · *Universidade Federal do Ceará (UFC)* · 2024 – 2025
-  * Projeto: *Modelagem Eficiente de Sistemas Preditivos Baseados em Aprendizado de Máquina Competitivo e Distribuído* (Bolsista CNPq PDJ, Lab. SPIRAL, parceria KTH e Universidade de Uppsala).
-* **Doutorado em Engenharia de Teleinformática** · *Universidade Federal do Ceará (UFC)* · 2019 – 2024 · *CRA: 8,96/10*
-  * Tese: [*Leakage Detection in a Real Water Distribution Network Through a Federated Prototype-Based Model*](https://repositorio.ufc.br/handle/riufc/80329).
-  * Orientação: Prof. Dr. Charles Casimiro Cavalcante (UFC) e Prof. Dr. Carlo Fischione (KTH Royal Institute of Technology).
-* **Pesquisador Visitante de Doutorado** · *KTH Royal Institute of Technology (School of EECS / NSE Division)*, Estocolmo, Suécia · jan – dez 2022.
-* **Mestrado em Engenharia de Teleinformática** · *Universidade Federal do Ceará (UFC)* · 2017 – 2019 · *CRA: 8,89/10*
-  * Dissertação: [*Detecção de falhas de curto-circuito em motores de indução trifásicos usando classificadores baseados em protótipos*](http://repositorio.ufc.br/handle/riufc/49906).
-* **Bacharelado em Engenharia de Computação** · *Universidade Federal do Ceará (UFC)* · 2011 – 2017 · *CRA: 7,43/10*
-  * Monografia: *Análise Não-Supervisionada de Falhas em Motores de Indução Trifásicos* (Orientação: Prof. Dr. Guilherme de Alencar Barreto).
-
----
-
-### Liderança e Atuação Industrial em P&amp;D
-
-* **Instituto Gridtech de Pesquisa e Desenvolvimento (Grupo Hexing Brasil)**
-  * **Cargo:** Pesquisador Líder | Coordenação Técnica em Ciência de Dados e P&amp;D · abr 2024 – o momento · Eusébio, Ceará, Brasil
-  * Liderança da equipe de P&amp;D Dados, unindo arquitetura prática de IA e sinais à gestão ágil de entregas, suporte ao credenciamento **CATI/MCTI** e governança técnica sob **P&amp;D ANEEL**, **Lei de TICs** e **Lei do Bem**.
-
-*(Fichas técnicas detalhadas dos 13 projetos ANEEL, Lei de TICs/MCTI e Acadêmicos estão disponíveis em [Portfólio de P&amp;D](/portfolio/), e o histórico completo em [Experiência](/experience/).)*
-
----
-
-### Publicações em Destaque
-
-* **A Federated Prototype-Based Model for IoT Systems: A Study Case for Leakage Detection in a Real Water Distribution Network**  
-  DP Sousa, JMB da Silva Jr, CC Cavalcante, C Fischione  
-  Em *Wireless Sensor Networks in Smart Environments*, Cap. 12, pp. 273–298, **Wiley-IEEE Press**, 2025.  
-  [DOI: 10.1002/9781394249879.ch12](https://doi.org/10.1002/9781394249879.ch12)
-* **Leakage detection in water distribution networks using machine-learning strategies**  
-  D Sousa, R Du, JMB da Silva Jr, CC Cavalcante, C Fischione  
-  *Water Supply*, vol. 23, nº 3, pp. 1115–1126, 2023.  
-  [DOI: 10.2166/ws.2023.054](https://doi.org/10.2166/ws.2023.054)
-* **Interpretable Water Leakage Detection Using Federated Prototype-Based Learning**  
-  DP Sousa, P Souza Neto, JMB da Silva Jr, CC Cavalcante, C Fischione  
-  *XVII Congresso Brasileiro de Inteligência Computacional (CBIC)*, Belo Horizonte, Brasil, 2025.  
-  [Acesso aos Anais](https://sbia.org.br/eventos/cbic_2025/cbic2025-1189943/)
-* **QoS Predictability in V2X Communication with Machine Learning**  
-  D Cavalcante, I Guerreiro, W Sun, CC Cavalcante, DA Sousa  
-  *IEEE 91st Vehicular Technology Conference (VTC2020-Spring)*, Antuérpia, Bélgica, 2020.  
-  [DOI: 10.1109/VTC2020-Spring48590.2020.9129490](https://doi.org/10.1109/VTC2020-Spring48590.2020.9129490)
-* **LVQ-type Classifiers for Condition Monitoring of Induction Motors: A Performance Comparison**  
-  DP Sousa, GA Barreto, CC Cavalcante, CMS Medeiros  
-  *Advances in Self-Organizing Maps, Learning Vector Quantization, Clustering and Data Visualization (WSOM+ 2019)*, Springer, vol. 976, pp. 130–139, 2019.  
-  [DOI: 10.1007/978-3-030-19642-4_13](https://doi.org/10.1007/978-3-030-19642-4_13)
-
-Acesse o catálogo completo em [Publicações](/publications/), [Google Scholar](https://scholar.google.com/citations?user=T7MdEY0AAAAJ&hl=pt-BR), [ResearchGate](https://www.researchgate.net/profile/Diego-Sousa-18) ou [Currículo Lattes](http://lattes.cnpq.br/3866699869645553).
+Navegue pelo **[Portfólio de P&amp;D](/portfolio/)** (13 projetos e diagramas de arquitetura), **[Publicações](/publications/)** (12 obras com BibTeX), **[Experiência &amp; Formação](/experience/)** ou **[Currículo](/cv/)**.
 
 </div>

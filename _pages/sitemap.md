@@ -9,10 +9,10 @@ author_profile: true
 {% include base_path %}
 
 <div class="lang-en">
-<p>Index of all pages, R&amp;D portfolio items, publications, and talks available on this website. An <a href="{{ base_path }}/sitemap.xml">XML sitemap</a> is also generated.</p>
+<p>Index of all pages, R&amp;D portfolio items, and publications available on this website. An <a href="{{ base_path }}/sitemap.xml">XML sitemap</a> is also generated.</p>
 </div>
 <div class="lang-pt">
-<p>Índice completo das páginas, projetos de P&amp;D, publicações e apresentações disponíveis neste site. Também há uma versão em <a href="{{ base_path }}/sitemap.xml">sitemap XML</a>.</p>
+<p>Índice completo das páginas, projetos de P&amp;D e publicações disponíveis neste site. Também há uma versão em <a href="{{ base_path }}/sitemap.xml">sitemap XML</a>.</p>
 </div>
 
 <h2><span class="lang-en">Pages</span><span class="lang-pt">Páginas</span></h2>

@@ -16,6 +16,7 @@
   .pub-bibtex-details,
   .back-link,
   .back-to-top,
+  .cv-nav-hint,
   .page__share,
   .page__related,
   .page__footer,
@@ -55,10 +56,38 @@
   }
 
   .snapshot-card,
+  .featured-card,
+  .impact-stat,
+  .cv-compact-list li,
   .portfolio-item-card,
   .portfolio-meta-sheet {
     break-inside: avoid;
     page-break-inside: avoid;
     background: #ffffff !important;
+  }
+
+  .cv-print-header {
+    display: block !important;
+    margin: 0 0 0.85rem;
+    padding-bottom: 0.55rem;
+    border-bottom: 1.5px solid #0f766e;
+
+    h1 {
+      font-size: 16pt !important;
+      margin: 0 0 0.15rem !important;
+    }
+
+    &__role {
+      font-size: 10.5pt;
+      font-weight: 600;
+      color: #0f766e !important;
+      margin: 0 0 0.2rem;
+    }
+
+    &__meta {
+      font-size: 9pt;
+      color: #334155 !important;
+      margin: 0;
+    }
   }
 }

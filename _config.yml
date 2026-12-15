@@ -6,7 +6,7 @@ locale                   : "en-US"
 title                    : "Diego Perdigão Sousa"
 title_separator          : "-"
 name                     : &name "Diego Perdigão Sousa"
-description              : &description "Portfolio of Diego Perdigão Sousa, Ph.D. — Tech Lead & Lead Researcher at Instituto Gridtech (Hexing Brasil), coordinating Data Science and regulated R&D (ANEEL, Lei de TICs & Lei do Bem). Expertise in Machine Learning, Time Series, Wavelets, Signal Processing, Anomaly Detection, Federated Learning, and Smart Grids."
+description              : &description "Portfolio of Diego Perdigão Sousa, Ph.D. — Data Scientist and Lead Researcher at Instituto Gridtech (Hexing Group), a CATI/MCTI-accredited ICT, managing Data R&D teams and regulated R&D portfolios (ANEEL, Lei de TICs & Lei do Bem). Expertise in ML, Time Series, Wavelets, Signal Processing, Anomaly Detection, Federated Learning, and Smart Grids."
 url                      : https://diegoperdigao.github.io
 baseurl                  : ""
 repository               : "diegoperdigao/diegoperdigao.github.io"
@@ -17,8 +17,8 @@ author:
   avatar           : "diego_photo.png"
   name             : "Diego Perdigão Sousa, D.Sc."
   pronouns         :
-  bio              : "Tech Lead & Lead Researcher at Instituto Gridtech (Hexing Brasil) | Data Science & R&D Coordination | Ph.D. (UFC) & KTH Exchange | ML, Time Series, Signal Processing & Smart Grids"
-  bio_pt           : "Tech Lead & Pesquisador Líder no Instituto Gridtech (Hexing Brasil) | Coordenação de P&D e Ciência de Dados | Doutor (UFC) & KTH | ML, Séries Temporais, Sinais & Smart Grids"
+  bio              : "Lead Researcher & Data R&D Coordinator at Instituto Gridtech (Hexing Group, CATI/MCTI) | Ph.D. (UFC) & KTH Exchange | ML, Signal Processing & Smart Grids"
+  bio_pt           : "Pesquisador Líder & Gestor de P&D Dados no Instituto Gridtech (Grupo Hexing, CATI/MCTI) | Doutor (UFC) & KTH | ML, Processamento de Sinais & Smart Grids"
   location         : "Fortaleza, Ceará, Brazil"
   location_pt      : "Fortaleza, Ceará, Brasil"
   employer         :
@@ -103,7 +103,6 @@ breadcrumbs              : false
 words_per_minute         : 160
 future                   : true
 read_more                : "disabled"
-talkmap_link             : false
 comments:
   provider               :
 atom_feed:
@@ -204,9 +203,6 @@ collections:
   portfolio:
     output: true
     permalink: /:collection/:path/
-  talks:
-    output: true
-    permalink: /:collection/:path/
 
 # Defaults
 defaults:
@@ -242,13 +238,6 @@ defaults:
       author_profile: true
       share: true
       comments: false
-  - scope:
-      path: ""
-      type: talks
-    values:
-      layout: talk
-      author_profile: true
-      share: true
 
 # Sass/SCSS
 sass:

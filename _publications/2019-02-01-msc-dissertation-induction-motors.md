@@ -28,9 +28,9 @@ bibtex: |
 
 Addresses non-invasive condition monitoring of three-phase induction motors targeting stator winding inter-turn short-circuit faults, evaluating GLVQ and GRLVQ classifiers over electrical and acoustic signatures.
 
-* **Degree:** M.Sc. in Teleinformatics Engineering (PPGETI / UFC)
-* **Advisor &amp; Co-supervisor:** Prof. Dr. Charles Casimiro Cavalcante and Prof. Dr. Guilherme de Alencar Barreto
-* **Repository:** [UFC Institutional Repository (Handle 49906)](http://repositorio.ufc.br/handle/riufc/49906)
+* **Degree:** M.Sc. in Teleinformatics Engineering (PPGETI / UFC · *GPA: 8.89/10*)
+* **Advisor &amp; Co-supervisor:** [Prof. Dr. Charles Casimiro Cavalcante](https://charlescasimiro.github.io/) (UFC) and [Prof. Dr. Guilherme de Alencar Barreto](http://lattes.cnpq.br/8902002461422112) (UFC)
+* **Repository &amp; PDF:** [UFC Institutional Repository (Handle 49906)](http://repositorio.ufc.br/handle/riufc/49906) · [Full Dissertation PDF](http://repositorio.ufc.br/bitstream/riufc/49906/5/2019_dis_dpsousa.pdf)
 
 </div>
 
@@ -40,9 +40,9 @@ Addresses non-invasive condition monitoring of three-phase induction motors targ
 
 Aborda o monitoramento não invasivo de motores de indução trifásicos com foco em falhas de curto-circuito entre espiras do estator, avaliando classificadores baseados em protótipos (GLVQ e GRLVQ) sobre sinais elétricos e acústicos.
 
-* **Titulação:** Mestrado em Engenharia de Teleinformática (PPGETI / UFC)
-* **Orientação:** Prof. Dr. Charles Casimiro Cavalcante e Prof. Dr. Guilherme de Alencar Barreto
-* **Repositório:** [Repositório Institucional UFC (Handle 49906)](http://repositorio.ufc.br/handle/riufc/49906)
+* **Titulação:** Mestrado em Engenharia de Teleinformática (PPGETI / UFC · *CRA: 8,89/10*)
+* **Orientação:** [Prof. Dr. Charles Casimiro Cavalcante](https://charlescasimiro.github.io/) (UFC) e [Prof. Dr. Guilherme de Alencar Barreto](http://lattes.cnpq.br/8902002461422112) (UFC)
+* **Repositório e PDF:** [Repositório Institucional UFC (Handle 49906)](http://repositorio.ufc.br/handle/riufc/49906) · [PDF Completo](http://repositorio.ufc.br/bitstream/riufc/49906/5/2019_dis_dpsousa.pdf)
 
 </div>
 

@@ -53,6 +53,18 @@ jobs:
           test -s _site/assets/js/site-controls.js
           test ! -e _site/pdf/Profile.pdf
           test -s _site/pdf/Resume_Diego_Perdigao_Sousa.pdf
+          test -s _site/talks/index.html
+          test -s _site/theses/index.html
+          grep -q '/publications/' _site/talks/index.html
+          grep -q '/experience/' _site/theses/index.html
+          if grep -q 'href="/talks/"\|href="/theses/"' _site/index.html; then
+            echo "Unexpected /talks/ or /theses/ link found on Home"
+            exit 1
+          fi
+          if grep -rn "details/certifications" _site/; then
+            echo "Found auth-walled LinkedIn certification URL in built site"
+            exit 1
+          fi
           for i in 01-repotex-aneel 02-cronos-ng-plus 03-mobile-offline-first 04-stateless-rest-expert 05-industrial-validation 06-smart-water-telemetry 07-recloser-hxd820-lora 08-zeus-ng-suite 09-ai-ticket-observability 10-postdoc-federated-noniid 11-smart-water-phd 12-motor-fault-lvq 13-amalia-som; do
             test -s "_site/images/portfolio/${i}.svg"
           done

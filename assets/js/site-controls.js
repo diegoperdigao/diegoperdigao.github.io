@@ -306,6 +306,11 @@
       return;
     }
 
+    if (target.closest('[data-print-cv]')) {
+      window.print();
+      return;
+    }
+
     if (target.closest('#back-to-top')) {
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }

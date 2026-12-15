@@ -28,9 +28,10 @@ bibtex: |
 
 Investigates automated leakage detection in municipal water distribution networks (WDNs) using federated prototype-based learning models. By exchanging compact class prototypes instead of raw acoustic or hydraulic measurements, distributed IoT nodes preserve operational data privacy while reducing communication overhead.
 
-* **Degree:** D.Sc. in Teleinformatics Engineering (PPGETI / UFC)
-* **Advisors:** Prof. Dr. Charles Casimiro Cavalcante (UFC) and Prof. Dr. Carlo Fischione (KTH Royal Institute of Technology, Sweden)
-* **Repository:** [UFC Institutional Repository (Handle 80329)](https://repositorio.ufc.br/handle/riufc/80329)
+* **Degree:** D.Sc. in Teleinformatics Engineering (PPGETI / UFC · *GPA: 8.96/10*)
+* **International Exchange:** Visiting Researcher at KTH Royal Institute of Technology (NSE Division, Stockholm, Sweden · Jan – Dec 2022)
+* **Advisors:** [Prof. Dr. Charles Casimiro Cavalcante](https://charlescasimiro.github.io/) (UFC) and [Prof. Dr. Carlo Fischione](https://people.kth.se/~carlofi/) (KTH Royal Institute of Technology, Sweden)
+* **Repository &amp; PDF:** [UFC Institutional Repository (Handle 80329)](https://repositorio.ufc.br/handle/riufc/80329) · [Full Thesis PDF](https://repositorio.ufc.br/bitstream/riufc/80329/1/2024_dpsousa.pdf)
 
 </div>
 
@@ -40,9 +41,10 @@ Investigates automated leakage detection in municipal water distribution network
 
 Investiga a detecção automatizada de vazamentos em redes municipais de distribuição de água utilizando aprendizado federado com modelos baseados em protótipos. Trocando apenas protótipos compactos em vez de séries temporais brutas, nós IoT preservam privacidade operacional e reduzem significativamente o tráfego de telemetria.
 
-* **Titulação:** Doutorado em Engenharia de Teleinformática (PPGETI / UFC)
-* **Orientação:** Prof. Dr. Charles Casimiro Cavalcante (UFC) e Prof. Dr. Carlo Fischione (KTH, Suécia)
-* **Repositório:** [Repositório Institucional UFC (Handle 80329)](https://repositorio.ufc.br/handle/riufc/80329)
+* **Titulação:** Doutorado em Engenharia de Teleinformática (PPGETI / UFC · *CRA: 8,96/10*)
+* **Estágio Doutoral no Exterior:** Pesquisador Visitante no KTH Royal Institute of Technology (Divisão NSE, Estocolmo, Suécia · jan – dez 2022)
+* **Orientação:** [Prof. Dr. Charles Casimiro Cavalcante](https://charlescasimiro.github.io/) (UFC) e [Prof. Dr. Carlo Fischione](https://people.kth.se/~carlofi/) (KTH, Suécia)
+* **Repositório e PDF:** [Repositório Institucional UFC (Handle 80329)](https://repositorio.ufc.br/handle/riufc/80329) · [PDF Completo](https://repositorio.ufc.br/bitstream/riufc/80329/1/2024_dpsousa.pdf)
 
 </div>
 

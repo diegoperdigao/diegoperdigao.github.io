@@ -20,8 +20,6 @@
               {% assign is_current = true %}
             {% elsif link.url == '/publications/' and page.url contains '/publication' %}
               {% assign is_current = true %}
-            {% elsif link.url == '/talks/' and page.url contains '/talks/' %}
-              {% assign is_current = true %}
             {% endif %}
             <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}"{% if is_current %} class="is-current" aria-current="page"{% endif %}><span class="lang-en">{{ link.title }}</span><span class="lang-pt">{{ link.title_pt | default: link.title }}</span></a></li>
           {% endfor %}

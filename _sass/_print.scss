@@ -5,7 +5,10 @@
 @media print {
   .masthead,
   .masthead__controls,
+  .masthead__menu-toggle,
+  .site-nav,
   .sidebar,
+  .author-profile,
   .toc,
   .pub-toc,
   .cv-download-box,
@@ -32,11 +35,13 @@
     margin: 0 !important;
     font-size: 11pt;
     line-height: 1.45;
+    overflow: visible !important;
   }
 
   #main,
   .archive,
   .page {
+    display: block !important;
     width: 100% !important;
     max-width: 100% !important;
     margin: 0 !important;

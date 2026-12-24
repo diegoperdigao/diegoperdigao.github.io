@@ -43,7 +43,7 @@ $type-size-7                : 0.6875em; // ~11px
 $type-size-8                : 0.625em;  // ~10px
 
 /* masthead properties */
-$masthead-height            : 70px;
+$masthead-height            : 68px;
 
 /* Sidebar properties */
 $sidebar-screen-min-width   : 1024px;
@@ -65,10 +65,10 @@ $body-color                 : #fff;
 $background-color           : #fff;
 $code-background-color      : #fafafa;
 $code-background-color-dark : $light-gray;
-$text-color                 : $dark-gray;
-$border-color               : $lighter-gray;
+$text-color                 : #334155;
+$border-color               : #e2e8f0;
 
-$primary-color              : #7a8288;
+$primary-color              : #0f766e;
 $success-color              : #62c462;
 $warning-color              : #f89406;
 $danger-color               : #ee5f5b;
@@ -102,11 +102,11 @@ $xing-color                 : #006567;
 
 
 /* links */
-$link-color                 : $info-color;
-$link-color-hover           : mix(#000, $link-color, 25%);
-$link-color-visited         : mix(#fff, $link-color, 25%);
-$masthead-link-color        : $primary-color;
-$masthead-link-color-hover  : mix(#000, $primary-color, 25%);
+$link-color                 : #0f766e;
+$link-color-hover           : #115e59;
+$link-color-visited         : #0d5c56;
+$masthead-link-color        : #334155;
+$masthead-link-color-hover  : #0f766e;
 
 
 /*

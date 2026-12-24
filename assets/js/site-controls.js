@@ -33,7 +33,7 @@
     document.documentElement.setAttribute('data-site-theme', normalized);
     var metaTheme = document.getElementById('site-theme-color');
     if (metaTheme) {
-      metaTheme.setAttribute('content', normalized === 'dark' ? '#0f1419' : '#ffffff');
+      metaTheme.setAttribute('content', normalized === 'dark' ? '#0b1117' : '#ffffff');
     }
     var toggleBtn = document.querySelector('[data-toggle-theme]');
     if (toggleBtn) {
@@ -41,7 +41,43 @@
     }
   }
 
-  /* 3. Portfolio Topic Filter + Instant Keyword Search */
+  /* 3. Accessible Mobile Navigation Drawer */
+  var mastheadEl = document.querySelector('.masthead');
+  var menuToggleBtn = document.querySelector('[data-mobile-menu-toggle]');
+  var navLinksEl = document.getElementById('site-nav-links');
+
+  function setMobileMenuOpen(isOpen, returnFocus) {
+    if (!mastheadEl || !menuToggleBtn) return;
+    mastheadEl.classList.toggle('is-nav-open', !!isOpen);
+    menuToggleBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    if (!isOpen && returnFocus) {
+      menuToggleBtn.focus();
+    }
+  }
+
+  if (menuToggleBtn && mastheadEl) {
+    window.addEventListener('resize', function () {
+      if (window.innerWidth >= 900 && mastheadEl.classList.contains('is-nav-open')) {
+        setMobileMenuOpen(false, false);
+      }
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && mastheadEl.classList.contains('is-nav-open')) {
+        setMobileMenuOpen(false, true);
+      }
+    });
+
+    if (navLinksEl) {
+      navLinksEl.addEventListener('click', function (e) {
+        if (e.target && e.target.closest && e.target.closest('a')) {
+          setMobileMenuOpen(false, false);
+        }
+      });
+    }
+  }
+
+  /* 4. Portfolio Topic Filter + Instant Keyword Search */
   function applyPortfolioFilters() {
     var items = document.querySelectorAll('.portfolio-item-wrap[data-topics]');
     if (!items.length) return;
@@ -89,7 +125,7 @@
     }
   }
 
-  /* 4. Publications Instant Keyword Search */
+  /* 5. Publications Instant Keyword Search */
   function applyPublicationSearch() {
     var items = document.querySelectorAll('.pub-item-wrap');
     if (!items.length) return;
@@ -126,7 +162,7 @@
     }
   }
 
-  /* 5. Clipboard Helper */
+  /* 6. Clipboard Helper */
   function fallbackCopy(text, onDone) {
     var ta = document.createElement('textarea');
     ta.value = text;
@@ -155,11 +191,7 @@
   syncLanguageUI(document.documentElement.getAttribute('data-site-lang') || 'en');
   syncThemeUI(document.documentElement.getAttribute('data-site-theme') || 'light');
 
-  if ((document.documentElement.getAttribute('data-site-lang') || 'en') === 'pt') {
-    window.dispatchEvent(new Event('resize'));
-  }
-
-  /* 6. Click-to-Enlarge Portfolio Lightbox */
+  /* 7. Click-to-Enlarge Portfolio Lightbox */
   var zoomables = document.querySelectorAll('img[data-zoomable="true"]');
   if (zoomables.length) {
     var overlay = document.createElement('div');
@@ -208,7 +240,7 @@
     });
   }
 
-  /* 7. Floating Back-to-Top Button */
+  /* 8. Floating Back-to-Top Button */
   var backToTopBtn = document.getElementById('back-to-top');
   if (backToTopBtn) {
     function syncBackToTopVisibility() {
@@ -240,6 +272,19 @@
     var target = evt.target;
     if (!target || !target.closest) return;
 
+    if (mastheadEl && mastheadEl.classList.contains('is-nav-open')) {
+      if (!target.closest('.masthead')) {
+        setMobileMenuOpen(false, false);
+      }
+    }
+
+    var menuBtn = target.closest('[data-mobile-menu-toggle]');
+    if (menuBtn) {
+      var currentlyOpen = mastheadEl && mastheadEl.classList.contains('is-nav-open');
+      setMobileMenuOpen(!currentlyOpen, false);
+      return;
+    }
+
     var langBtn = target.closest('[data-set-lang]');
     if (langBtn) {
       var chosen = langBtn.getAttribute('data-set-lang');
@@ -247,7 +292,6 @@
         localStorage.setItem('site_lang', chosen);
       } catch (e) {}
       syncLanguageUI(chosen);
-      window.dispatchEvent(new Event('resize'));
       return;
     }
 
@@ -312,7 +356,8 @@
     }
 
     if (target.closest('#back-to-top')) {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
     }
   });
 })();
